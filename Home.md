@@ -12,3 +12,8 @@ GeeDee solves two problems that arise with every new game you build: First, you 
 * Data import from various sources such as Microsoft Excel
 * Export and import of localization tables
 * Command-line support for easy integration into CI and other tool chains
+
+## Name Finding
+
+* Tome
+* Codex
