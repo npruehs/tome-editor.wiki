@@ -1,2 +1,2 @@
- **Field.** Smallest unit of data. Single attribute of a record.
+* **Field.** Smallest unit of data. Single attribute of a record.
 * **Record.** Collection of fields.
