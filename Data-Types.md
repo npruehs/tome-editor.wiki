@@ -1,5 +1,3 @@
-# Supported Data Types
-
 ## Boolean
 
 Boolean value (true or false).
