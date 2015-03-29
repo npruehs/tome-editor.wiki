@@ -4,4 +4,5 @@ Welcome to the official GeeDee development wiki!
 
 * Import of arbitrary data field definitions including constraints
 * Arbitrary output data formats through templates
+* Splitting data up into multiple files for improved collaboration
 * Data import from various sources such as Microsoft Excel
