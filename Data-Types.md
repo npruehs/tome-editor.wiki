@@ -1,3 +1,5 @@
+# Basic Data Types
+
 ## Boolean
 
 Boolean value (true or false).
@@ -25,3 +27,7 @@ Series of Unicode characters.
 ## Vector
 
 Two- or three-dimensional vector of ints or floats.
+
+# Lists
+
+Lists of any of the basic data types.
