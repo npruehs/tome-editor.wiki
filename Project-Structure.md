@@ -1,4 +1,4 @@
-Common GeeDee projects consist of several files, each of which can be checked in to version control for easy collaboration.
+Common Tome projects consist of several files, each of which can be checked in to version control for easy collaboration.
 
 ## Project File
 
