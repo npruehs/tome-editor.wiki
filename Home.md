@@ -10,7 +10,7 @@ GeeDee solves two problems that arise with every new game you build: First, you 
 * Hierarchical record structure
 * Splitting data up into multiple files for improved collaboration
 * Data import from various sources such as Microsoft Excel
-* Export and import of localization tables
+* Export and import of localization tables as CSV and TMX
 * Command-line support for easy integration into CI and other tool chains
 
 ## Name Finding
