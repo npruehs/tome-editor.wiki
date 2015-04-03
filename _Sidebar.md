@@ -1,3 +1,5 @@
+# Contents
+
 ### Using Tome
 
 1. [Using Tome](https://github.com/npruehs/game-data-editor/wiki/Using-Tome)
