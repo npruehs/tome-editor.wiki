@@ -16,3 +16,21 @@ Creating a new Tome project is pretty straight-forward:
 1. Click _OK_.
 
 When creating a new Tome project, the above files will be created automatically in the specified directory.
+
+# Opening A Project
+
+Opening an existing Tome project is as easy as creating a new one:
+
+1. Click _File > Open Project..._
+1. Navigate to the location of the project to open and select the .tproj file.
+1. Click _Open_.
+
+This will load the specified project, along with all of its field definitions and records.
+
+# Saving The Project
+
+The current Tome project can be saved as follows:
+
+1. Click _File > Save Project._
+
+When saving the current project, all changes to field definitions and records will be written to disk.
