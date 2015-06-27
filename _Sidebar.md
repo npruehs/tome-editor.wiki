@@ -6,6 +6,7 @@
 
 1. [Introduction](https://github.com/npruehs/game-data-editor/wiki/Introduction)
 1. [Getting Started](https://github.com/npruehs/game-data-editor/wiki/Getting-Started)
+1. [Window Overview](https://github.com/npruehs/game-data-editor/wiki/Window-Overview)
 1. [Game Configurations](https://github.com/npruehs/game-data-editor/wiki/Game-Configurations)
 
 ### Developing Tome
