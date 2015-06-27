@@ -1,5 +1,7 @@
 # Contents
 
+[Home](https://github.com/npruehs/tome-editor/wiki)
+
 ### Using Tome
 
 1. [Introduction](https://github.com/npruehs/game-data-editor/wiki/Introduction)
