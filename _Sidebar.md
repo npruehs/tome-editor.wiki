@@ -11,4 +11,5 @@
 
 1. [Data Types](https://github.com/npruehs/game-data-editor/wiki/Data-Types)
 1. [Project Structure](https://github.com/npruehs/game-data-editor/wiki/Project-Structure)
+1. [Adding Custom Datatypes](https://github.com/npruehs/game-data-editor/wiki/Adding-Custom-Datatypes)
 1. [Glossary](https://github.com/npruehs/game-data-editor/wiki/Glossary)
