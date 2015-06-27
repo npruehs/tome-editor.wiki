@@ -3,6 +3,7 @@
 ### Using Tome
 
 1. [Introduction](https://github.com/npruehs/game-data-editor/wiki/Introduction)
+1. [Game Configurations](https://github.com/npruehs/game-data-editor/wiki/Game-Configurations)
 
 ### Developing Tome
 
