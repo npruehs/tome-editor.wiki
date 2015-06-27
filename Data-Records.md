@@ -11,7 +11,9 @@ New data records can be added to your game as follows:
 
 ## Editing Records
 
-Records can be edited just by double-clicking any record in the Record Tree View.
+Records can be edited just by double-clicking any record in the Record Tree View to the left. This shows the same window as adding a new record, and allows changing record names and fields.
+
+By double-clicking any field in the Record Data Grid to the right, you can edit the current value of that field. This will bring up a window showing the name, type and description of the edited field, and will validate any entered data.
 
 ## Deleting Records
 
