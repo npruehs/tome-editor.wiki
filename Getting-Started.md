@@ -1,8 +1,8 @@
-# Getting Tome
+## Getting Tome
 
 The [latest release build](https://github.com/npruehs/tome-editor/releases) can always be downloaded from the [GitHub Releases page](https://github.com/npruehs/tome-editor/releases). Just download and extract the archive, no installation required.
 
-# Example Project
+## Example Project
 
 To get a basic understanding of how to work with the Tome, we suggest you take a look at the example project shipped with the editor:
 
