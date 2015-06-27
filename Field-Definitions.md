@@ -26,3 +26,22 @@ In order to store data for your game, you need to add data fields first.
 An internal unique field identifier will automatically be generated from your field name. If your project consists of multiple field definition files, you can specify the file to contain your new field.
 
 > It is always a good idea to add a precise description of your field. This helps designers to provide the correct data, and reduces the turnaround time when adding new game data. For instance, if you're adding a _Movement Speed_ field, you might want to specify the unit you're using to measure speed (e.g. meters per second, or tiles per turn).
+
+## Editing Fields
+
+Field definitions can be edited in the Field Definitions window:
+
+1. In the main window, click _Fields > Field Definitions..._
+1. In the Field Definitions window, double-click any field.
+1. Change name, type, default value and description as desired.
+1. Click _OK_.
+
+Note that changing the type a field might invalidate the data of any records using that field.
+
+## Deleting Fields
+
+Existing field definitions can be removed in the Field Definitions window as follows:
+
+1. In the main window, click _Fields > Field Definitions..._
+1. In the Field Definitions window, select any field.
+1. Click Fields > _Delete Field_.
