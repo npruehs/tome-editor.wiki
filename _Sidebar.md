@@ -9,6 +9,7 @@
 1. [Window Overview](https://github.com/npruehs/game-data-editor/wiki/Window-Overview)
 1. [Project Structure](https://github.com/npruehs/game-data-editor/wiki/Project-Structure)
 1. [Field Definitions](https://github.com/npruehs/game-data-editor/wiki/Field-Definitions)
+1. [Data Records](https://github.com/npruehs/game-data-editor/wiki/Data-Records)
 1. [Game Configurations](https://github.com/npruehs/game-data-editor/wiki/Game-Configurations)
 
 ### Developing Tome
