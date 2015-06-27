@@ -1,4 +1,4 @@
-# Tome Files
+## Tome Files
 
 Common Tome projects consist of several files, each of which can be checked in to version control for easy collaboration.
 
@@ -7,7 +7,7 @@ Common Tome projects consist of several files, each of which can be checked in t
 * **Data Files (.tdata).** Hold the main game data, collections of records with field values.
 * **Export Template Files (.texport).** Specify how to export game data so it can be read by the game engine.
 
-# Creating Projects
+## Creating Projects
 
 Creating a new Tome project is pretty straight-forward:
 
@@ -17,7 +17,7 @@ Creating a new Tome project is pretty straight-forward:
 
 When creating a new Tome project, the above files will be created automatically in the specified directory.
 
-# Opening Projects
+## Opening Projects
 
 Opening an existing Tome project is as easy as creating a new one:
 
@@ -27,7 +27,7 @@ Opening an existing Tome project is as easy as creating a new one:
 
 This will load the specified project, along with all of its field definitions and records.
 
-# Saving Projects
+## Saving Projects
 
 The current Tome project can be saved as follows:
 
