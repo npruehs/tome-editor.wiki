@@ -1,5 +1,7 @@
 Aside from the menu bar and toolbar at the top and the status bar at the bottom, the main window of the Tome editor is divided into two parts.
 
+![Window Overview](https://github.com/npruehs/tome-editor/blob/develop/Doc/Manual/Images/WindowOverview.png)
+
 ## Records Tree View
 
 The Records Tree View at the left shows all data files that have been added to your project. You can expand each of the tree view nodes of these data files, and the Records Tree View will show the [records](https://github.com/npruehs/tome-editor/wiki/Data-Records) of that file. Select any record in the tree view to show its data in the Record Data Grid.
