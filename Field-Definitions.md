@@ -12,7 +12,7 @@ Currently, Tome supports the following basic data types:
 
 More data types, such as enums or lists, will be added in future releases.
 
-In _records_, fields are associated with values to make up the actual data of your game.
+In [records](https://github.com/npruehs/tome-editor/wiki/Data-Records), fields are associated with values to make up the actual data of your game.
 
 ## Adding Fields
 
