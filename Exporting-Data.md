@@ -32,7 +32,7 @@ Upon encountering the `$RECORDS$` placeholder in the file template (see above), 
 
 ### Export Field Value Template (.texportv)
 
-Finally, Tome will write the actual values of all of your record fields by applying your field value template. Two placeholders `$FIELD_ID$` and `$FIELD_VALUE$` will be automatically replaced:
+Finally, Tome will write the actual values of all of your record fields by applying your field value template. Two placeholders `$FIELD_ID$`, `$FIELD_TYPE$` and `$FIELD_VALUE$` will be automatically replaced:
 
           "$FIELD_ID$": "$FIELD_VALUE$"
 
