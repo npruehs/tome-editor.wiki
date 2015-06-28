@@ -30,3 +30,26 @@ For example, your source code might contain the following field (C#):
 	   @tomedefault 100
 	 */
 	public int Health { get; set; }
+
+## Importing Field Definitions
+
+If your source code contains any of the above tags, you can easily import field definitions as follows:
+
+1. In the main window, click _Import > Import Field Definitions..._
+1. Navigate to the root of your game project.
+1. Click _OK_.
+
+Tome will automatically parse all source code files in the specified folder and its subfolders, adding new fields and updating existing ones as necessary.
+
+## Supported Languages
+
+Currently, Tome checks files with the following extensions:
+
+* `.c`
+* `.cpp`
+* `.cs`
+* `.java`
+* `.php`
+* `.py`
+
+If you need any additional file extensions, [feel free to tell us](https://github.com/npruehs/tome-editor/issues/new)!
