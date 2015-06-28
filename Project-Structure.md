@@ -17,6 +17,8 @@ Creating a new Tome project is pretty straight-forward:
 
 When creating a new Tome project, the above files will be created automatically in the specified directory.
 
+![New Project](https://github.com/npruehs/tome-editor/blob/develop/Doc/Manual/Images/NewProject.png)
+
 ## Opening Projects
 
 Opening an existing Tome project is as easy as creating a new one:
