@@ -1,4 +1,4 @@
-_Records_ associate fields with values to make up the actual data of your game. Each records consists of a collection of fields with their respective values.
+_Records_ associate fields with values to make up the actual data of your game. Each record consists of a collection of fields with their respective values.
 
 ## Adding Records
 
