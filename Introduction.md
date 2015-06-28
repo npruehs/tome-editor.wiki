@@ -6,7 +6,19 @@ Obviously, the goal of each team should be to reduce the turnaround time to a mi
 
 Tome provides you all benefits of this approach, such as a nice editing environment for designers along with automatic data conversion for engineers, while eliminating many of their drawbacks by providing additional data validation, for instance.
 
-## Data Format
+## Organizing Your Data
+
+If you're not familiar with [component-based design](http://www.npruehs.de/game-models-a-different-approach-i/), I highly recommend you [catch up on this](http://www.npruehs.de/game-models-a-different-approach-i/).
+
+The idea is to organize all of your game entities as aggregations of components, which in turn encapsulate independent functionality. This corresponds to recommendations by the Gang of Four, who suggest “favoring object composition over class inheritance”. A similar approach is used by the Unity3D game engine, for example.
+
+Let’s assume that we have implemented three components that are to make up our game entities: PositionComponent, HealthComponent and AttackComponent. Most of our entities will have at least the first component attached, for they have to be located somewhere in our game world. Many of them will have a HealthComponent attached as well, such as trees, buildings or soldiers that can be targeted and attacked. The AttackComponent is added to all fighting entities, e. g. knights and watchtowers.
+
+This approach allows your designers to arbitrarily re-combine aspects of your game: Suddenly, all objects in your game world can (or cannot) be visible, move around, attack, explode, be targeted, become selected or follow a path, just to name a few. You got this huge building that needs to behave like a tree? No problem, just add the TreeComponent.
+
+Tome enforces this approach by allowing records to have arbitrary collections of fields, as we will see later. Trust me, your designers will love it.
+
+## File Format
 
 Tome prefers text files over binary files, for many reasons. First, text files improve collaboration and work well with source control management, because they can be easily split and merged by anyone. Next, if something's messed up, it is usually possible to fix the data without the help of additional tools. Finally, compared to Excel spreadsheets for instance, text is usually platform-independent - you can use them on any platform and easily serialize them and send them over the network.
 
