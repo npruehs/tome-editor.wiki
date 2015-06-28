@@ -11,7 +11,7 @@
 1. [Field Definitions](https://github.com/npruehs/game-data-editor/wiki/Field-Definitions)
 1. [Data Records](https://github.com/npruehs/game-data-editor/wiki/Data-Records)
 1. [Exporting Data](https://github.com/npruehs/game-data-editor/wiki/Exporting-Data)
-1. [Importing Fields From Source Code](https://github.com/npruehs/game-data-editor/wiki/Importing-Fields-From-Source-Code)
+1. [Importing Fields From Source](https://github.com/npruehs/game-data-editor/wiki/Importing-Fields-From-Source-Code)
 1. [Game Configurations](https://github.com/npruehs/game-data-editor/wiki/Game-Configurations)
 
 ### Developing Tome
