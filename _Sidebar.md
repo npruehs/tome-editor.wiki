@@ -16,4 +16,3 @@
 ### Developing Tome
 
 1. [Adding Custom Datatypes](https://github.com/npruehs/game-data-editor/wiki/Adding-Custom-Datatypes)
-1. [Glossary](https://github.com/npruehs/game-data-editor/wiki/Glossary)
