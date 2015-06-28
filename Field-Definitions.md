@@ -1,5 +1,7 @@
 The smallest unit of data in Tome is called a _field_. Each field has a name, a textual description, a specific type, a default value for that type, and optional value constraints.
 
+![Field Definitions](https://github.com/npruehs/tome-editor/blob/develop/Doc/Manual/Images/FieldDefinitions.png)
+
 Currently, Tome supports the following basic data types:
 
 * **Boolean.** Boolean value (true or false).
@@ -26,6 +28,8 @@ In order to store data for your game, you need to add data fields first.
 An internal unique field identifier will automatically be generated from your field name. If your project consists of multiple field definition files, you can specify the file to contain your new field.
 
 > It is always a good idea to add a precise description of your field. This helps designers to provide the correct data, and reduces the turnaround time when adding new game data. For instance, if you're adding a _Movement Speed_ field, you might want to specify the unit you're using to measure speed (e.g. meters per second, or tiles per turn).
+
+![New Field](https://github.com/npruehs/tome-editor/blob/develop/Doc/Manual/Images/NewField.png)
 
 ## Editing Fields
 
