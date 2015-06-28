@@ -1,4 +1,4 @@
-Programmers are lazy. So are we. While you could add all of your field definitions through the Field Definitions window, Tome allows you to automatically import fields from the source code of your game. This is achieved through comment parsing, similar to the approach used by API documentation generation tools such as Doxygen or Sandcastle.
+Programmers are lazy. So are we. While you could add all of your field definitions through the [Field Definitions window](https://github.com/npruehs/tome-editor/wiki/Field-Definitions), Tome allows you to automatically import fields from the source code of your game. This is achieved through comment parsing, similar to the approach used by API documentation generation tools such as Doxygen or Sandcastle.
 
 ## Tome Comment Format
 
