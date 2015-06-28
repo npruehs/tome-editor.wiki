@@ -34,3 +34,15 @@ Finally, Tome will write the actual values of all of your record fields by apply
 
           "$FIELD_ID$": "$FIELD_VALUE$"
 
+### Export Record Delimiter (.texportrd)
+
+As most text-based data formats require records to be separated from each other by one or more delimiter characters, you may specify your delimiter string in the forth file. This will be inserted after each record except for the last one. In our JSON example, this file contains just a single comma and a line break.
+
+    ,
+    
+### Export Field Value Delimiter (.texportvd)
+
+Just as for records, field values often require to be separated from each other by one or more delimiter characters. You may specify your delimiter string in the fifth file. This will be inserted after each field value of the same record, except for the last one. Again, in our JSON example, this file contains just a single comma and a line break.
+
+    ,
+
