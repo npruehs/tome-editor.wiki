@@ -50,7 +50,7 @@ Just as for records, field values often require to be separated from each other 
 
 ## Adding Export Templates
 
-In order to make the above export template available in Tome, you need to add references to the template files to your Tome project file (.tproj):
+In order to make the above export template available in Tome, you need to add references to the template files to your Tome project file (.tproj). This is also the place to specify the name of your template, as it should be shown in the editor menu bar, as well as the default file extension of the exported files:
 
 	<?xml version="1.0" encoding="utf-8"?>
 	<TomeProject>
@@ -74,3 +74,12 @@ In order to make the above export template available in Tome, you need to add re
 		</Template>
 	  </RecordExportTemplates>
 	</TomeProject>
+
+## Exporting Data
+
+After having added the export template to your project file, it will be available from the Export menu:
+
+1. In the main window menu bar, click _Export_.
+1. Select the template to export the data with.
+1. Specify an output file.
+1. Click _Save_.
