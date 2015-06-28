@@ -48,3 +48,29 @@ Just as for records, field values often require to be separated from each other 
 
     ,
 
+## Adding Export Templates
+
+In order to make the above export template available in Tome, you need to add references to the template files to your Tome project file (.tproj):
+
+	<?xml version="1.0" encoding="utf-8"?>
+	<TomeProject>
+	  <Name>Tome Example Project</Name>
+	  <Description />
+	  <FieldDefinitions>
+		<Path>Tome Example Project.tfields</Path>
+	  </FieldDefinitions>
+	  <Records>
+		<Path>Tome Example Project.tdata</Path>
+	  </Records>
+	  <RecordExportTemplates>
+		<Template>
+		  <Name>JSON</Name>
+		  <FileExtension>.json</FileExtension>
+		  <RecordFileTemplate>Tome Example Project JSON Export.texportf</RecordFileTemplate>
+		  <RecordTemplate>Tome Example Project JSON Export.texportr</RecordTemplate>
+		  <RecordDelimiter>Tome Example Project JSON Export.texportrd</RecordDelimiter>
+		  <FieldValueTemplate>Tome Example Project JSON Export.texportv</FieldValueTemplate>
+		  <FieldValueDelimiter>Tome Example Project JSON Export.texportvd</FieldValueDelimiter>
+		</Template>
+	  </RecordExportTemplates>
+	</TomeProject>
