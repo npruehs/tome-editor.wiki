@@ -24,7 +24,7 @@ In order to store data for your game, you need to add data fields first.
 1. Enter a name, type, default value and description for the new field.
 1. Click _OK_.
 
-An internal unique field identifier will automatically be generated from your field name. If your project consists of multiple field definition files, you can specify the file to contain your new field.
+An internal unique field identifier will automatically be generated from your field name.
 
 > It is always a good idea to add a precise description of your field. This helps designers to provide the correct data, and reduces the turnaround time when adding new game data. For instance, if you're adding a _Movement Speed_ field, you might want to specify the unit you're using to measure speed (e.g. meters per second, or tiles per turn).
 
