@@ -52,28 +52,34 @@ Just as for records, field values often require to be separated from each other 
 
 In order to make the above export template available in Tome, you need to add references to the template files to your Tome project file (.tproj). This is also the place to specify the name of your template, as it should be shown in the editor menu bar, as well as the default file extension of the exported files:
 
-	<?xml version="1.0" encoding="utf-8"?>
-	<TomeProject>
-	  <Name>Tome Example Project</Name>
-	  <Description />
-	  <FieldDefinitions>
-		<Path>Tome Example Project.tfields</Path>
-	  </FieldDefinitions>
-	  <Records>
-		<Path>Tome Example Project.tdata</Path>
-	  </Records>
-	  <RecordExportTemplates>
-		<Template>
-		  <Name>JSON</Name>
-		  <FileExtension>.json</FileExtension>
-		  <RecordFileTemplate>Tome Example Project JSON Export.texportf</RecordFileTemplate>
-		  <RecordTemplate>Tome Example Project JSON Export.texportr</RecordTemplate>
-		  <RecordDelimiter>Tome Example Project JSON Export.texportrd</RecordDelimiter>
-		  <FieldValueTemplate>Tome Example Project JSON Export.texportv</FieldValueTemplate>
-		  <FieldValueDelimiter>Tome Example Project JSON Export.texportvd</FieldValueDelimiter>
-		</Template>
-	  </RecordExportTemplates>
-	</TomeProject>
+	<?xml version="1.0" encoding="UTF-8"?>
+    <TomeProject>
+        <Name>Tome Example Project</Name>
+        <FieldDefinitions>
+            <Path>Tome Example Project</Path>
+        </FieldDefinitions>
+        <Records>
+            <Path>Tome Example Project</Path>
+        </Records>
+        <RecordExportTemplates>
+            <Template>
+                <Name>HTML</Name>
+                <FileExtension>.html</FileExtension>
+            </Template>
+            <Template>
+                <Name>JSON</Name>
+                <FileExtension>.json</FileExtension>
+            </Template>
+            <Template>
+                <Name>Slash XML</Name>
+                <FileExtension>.blueprints.xml</FileExtension>
+            </Template>
+            <Template>
+                <Name>StarCraft II XML</Name>
+                <FileExtension>.xml</FileExtension>
+            </Template>
+        </RecordExportTemplates>
+    </TomeProject>
 
 ## Exporting Data
 
