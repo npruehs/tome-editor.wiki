@@ -2,13 +2,16 @@ Developing games is all about data. With game systems for modifying data and use
 
 Tome solves two problems that arise with every new game you build: First, you can import the definition of your game's data so game designers can create new data records and modify existing ones very conveniently. Second, you can export the results to any format your game engine understands.
 
-
 ## Features
 
-* Import of arbitrary data field definitions including constraints
+* Creating data field definitions including constraints
+* Editing record values conveniently with tooltips and validation
 * Arbitrary output data formats through templates
-* Hierarchical record structure
 * Splitting data up into multiple files for improved collaboration
+
+### In Development (subject to change)
+
+* Hierarchical record structure
 * Data import from various sources such as Microsoft Excel
 * Export and import of localization tables as CSV and TMX
 * Command-line support for easy integration into CI and other tool chains
