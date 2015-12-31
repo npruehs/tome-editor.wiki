@@ -6,11 +6,10 @@ Currently, Tome supports the following basic data types:
 
 * **Boolean.** Boolean value (true or false).
 * **Color.** 32-bit RGBA color.
-* **Float.** Single-precision floating-point number.
-* **Int.** 32-bit signed integer.
+* **Integer.** 32-bit signed integer.
+* **Real.** Single-precision floating-point number.
 * **Reference.** Reference to another record of data (e.g. projectile fired by a weapon).
 * **String.** Series of Unicode characters.
-* **Vector3F.** Three-dimensional vector of float values.
 
 More data types, such as enums or lists, will be added in future releases.
 
