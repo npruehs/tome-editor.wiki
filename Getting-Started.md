@@ -8,6 +8,6 @@ To get a basic understanding of how to work with the Tome, we suggest you take a
 
 1. Click _File > Open Project_.
 1. Navigate to your _Tome_ directory.
-1. Select _Example\Tome Project\Tome Example Project.tproj_.
+1. Select _Doc/Example/Tome Example Project.tproj_.
 
 You can now take a look around and follow the next sections of this manual with some reasonable example data instead of just staring at blank windows.
