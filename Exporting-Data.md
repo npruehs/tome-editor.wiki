@@ -76,9 +76,10 @@ The same goes for components. In most cases, these require to be separated from 
 
 In order to make the above export template available in Tome, you need to add references to the template files to your Tome project file (.tproj). This is also the place to specify the name of your template, as it should be shown in the editor menu bar, as well as the default file extension of the exported files:
 
-	<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
     <TomeProject>
         <Name>Tome Example Project</Name>
+        <Components />
         <FieldDefinitions>
             <Path>Tome Example Project</Path>
         </FieldDefinitions>
@@ -89,21 +90,35 @@ In order to make the above export template available in Tome, you need to add re
             <Template>
                 <Name>HTML</Name>
                 <FileExtension>.html</FileExtension>
+                <TypeMap/>
             </Template>
             <Template>
                 <Name>JSON</Name>
                 <FileExtension>.json</FileExtension>
+                <TypeMap/>
             </Template>
             <Template>
                 <Name>Slash XML</Name>
                 <FileExtension>.blueprints.xml</FileExtension>
+                <TypeMap>
+                    <Mapping TomeType="Boolean" ExportedType="System.Boolean"/>
+                    <Mapping TomeType="Color" ExportedType="System.String"/>
+                    <Mapping TomeType="Integer" ExportedType="System.Int32"/>
+                    <Mapping TomeType="Real" ExportedType="System.Single"/>
+                    <Mapping TomeType="Reference" ExportedType="System.String"/>
+                    <Mapping TomeType="String" ExportedType="System.String"/>
+                </TypeMap>
             </Template>
             <Template>
                 <Name>StarCraft II XML</Name>
                 <FileExtension>.xml</FileExtension>
+                <TypeMap/>
             </Template>
         </RecordExportTemplates>
+        <Types />
     </TomeProject>
+
+Because almost every game engine has their own name for the basic data types, you may specify a _type map_ for automatically replacing Tome data type names by the ones of your engine.
 
 ## Exporting Data
 
