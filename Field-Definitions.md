@@ -41,7 +41,7 @@ Field definitions can be edited in the Field Definitions window:
 1. Change name, type, default value and description as desired.
 1. Click _OK_.
 
-Note that changing the type a field might invalidate the data of any records using that field.
+> Note that changing the type a field might invalidate the data of any records using that field.
 
 ## Deleting Fields
 
