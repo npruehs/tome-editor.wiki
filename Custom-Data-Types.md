@@ -19,7 +19,7 @@ Now, your new type will be available when creating new fields, providing combo b
 
 > Enumerations are much less error-prone for designers than strings. Whenever you've got a limited set of values, such as armor types (e.g. mail, leather, cloth), prefer enumerations over strings.
 
-![New Field](https://github.com/npruehs/tome-editor/blob/develop/Doc/Manual/Images/CustomType.png)
+![Custom Type](https://github.com/npruehs/tome-editor/blob/develop/Doc/Manual/Images/CustomType.png)
 
 ## Editing Types
 
