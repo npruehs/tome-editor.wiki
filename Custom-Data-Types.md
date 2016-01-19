@@ -1,0 +1,42 @@
+Most projects will require more than the few built-in data types. A popular example is using _enumerations_ for creating custom value ranges, such as damage types or difficulty levels.
+
+In Tome, you can create your own enumerations and specify their values.
+
+More custom data types, such as limited strings or number intervals will be added in a future release.
+
+## Adding Types
+
+In order to use a custom type for your game, you need to create one first.
+
+1. In the main window, click _Fields > Manage Custom Types..._
+1. In the Custom Types window, click _Custom Types > New Custom Type..._
+1. In the Enumeration window, specify a name for the new type.
+1. In same window, click _New Member_ to add values to the enumeration.
+1. After you have added all values, close the Enumeration window by clicking _OK_.
+1. Close the Custom Types window.
+
+Now, your new type will be available when creating new fields, providing combo boxes for specifying field values.
+
+> Enumerations are much less error-prone for designers than strings. Whenever you've got a limited set of values, such as armor types (e.g. mail, leather, cloth), prefer enumerations over strings.
+
+![New Field](https://github.com/npruehs/tome-editor/blob/develop/Doc/Manual/Images/CustomType.png)
+
+## Editing Types
+
+You can modify existing custom types later, adding or removing values.
+
+1. In the main window, click _Fields > Manage Custom Types..._
+1. In the Custom Types window, double-click any existing type.
+1. In the Enumeration, click _New Member_ and/or _Delete Member_ as desired.
+1. Close the Enumeration window by clicking _OK_.
+1. Close the Custom Types window.
+
+## Deleting Types
+
+Custom types can be deleted again from the Custom Types window.
+
+1. In the main window, click _Fields > Manage Custom Types..._
+1. In the Custom Types window, select any type and click _Custom Types > Delete Custom Type..._
+1. Close the Custom Types window.
+
+> Note that changing or deleting a type might invalidate any records using that type.
