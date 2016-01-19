@@ -36,7 +36,7 @@ You can modify existing custom types later, adding or removing values.
 Custom types can be deleted again from the Custom Types window.
 
 1. In the main window, click _Fields > Manage Custom Types..._
-1. In the Custom Types window, select any type and click _Custom Types > Delete Custom Type..._
+1. In the Custom Types window, select any type and click _Custom Types > Delete Custom Type._
 1. Close the Custom Types window.
 
 > Note that changing or deleting a type might invalidate any records using that type.
