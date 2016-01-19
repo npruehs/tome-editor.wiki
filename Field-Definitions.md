@@ -21,7 +21,7 @@ Lists will be added in a future release.
 
 In order to store data for your game, you need to add data fields first.
 
-1. In the main window, click _Fields > Field Definitions..._
+1. In the main window, click _Fields > Manage Field Definitions..._
 1. In the Field Definitions window, click _Fields > New Field..._
 1. Enter a name, type, default value and description for the new field.
 1. Click _OK_.
