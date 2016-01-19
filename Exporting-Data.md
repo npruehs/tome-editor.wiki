@@ -76,7 +76,7 @@ The same goes for components. In most cases, these require to be separated from 
 
 In order to make the above export template available in Tome, you need to add references to the template files to your Tome project file (.tproj). This is also the place to specify the name of your template, as it should be shown in the editor menu bar, as well as the default file extension of the exported files:
 
-<?xml version="1.0" encoding="UTF-8"?>
+    <?xml version="1.0" encoding="UTF-8"?>
     <TomeProject>
         <Name>Tome Example Project</Name>
         <Components />
