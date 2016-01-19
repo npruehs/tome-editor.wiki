@@ -30,6 +30,24 @@ Upon encountering the `$RECORDS$` placeholder in the file template (see above), 
     $RECORD_FIELDS$
         }
 
+If your game engine needs fields to be organized as components, you can insert the `$RECORD_COMPONENTS$` placeholder as well. This will cause Tome to apply the components templates as well (see below).
+
+      {
+            "id": "$RECORD_ID$",
+            "attributes": {
+      $RECORD_FIELDS$
+            },
+            "components": [
+      $RECORD_COMPONENTS$
+            ]
+      }
+
+### Export Component Template (.texportc)
+
+In case you are exporting record components, Tome will apply this template for each component that contains at least one field used by the record.
+
+                "$COMPONENT_NAME$"
+
 ### Export Field Value Template (.texportv)
 
 Finally, Tome will write the actual values of all of your record fields by applying your field value template. The placeholders `$FIELD_ID$`, `$FIELD_TYPE$` and `$FIELD_VALUE$` will automatically be replaced:
@@ -45,6 +63,12 @@ As most text-based data formats require records to be separated from each other 
 ### Export Field Value Delimiter (.texportvd)
 
 Just as for records, field values often require to be separated from each other by one or more delimiter characters. You may specify your delimiter string in the fifth file. This will be inserted after each field value of the same record, except for the last one. Again, in our JSON example, this file contains just a single comma and a line break.
+
+    ,
+
+### Export Component Delimiter (.texportvd)
+
+The same goes for components. In most cases, these require to be separated from each other by one or more delimiter characters as well. You may specify your delimiter string in the seventh file. This will be inserted after each component of the same record, except for the last one. Again, in our JSON example, this file contains just a single comma and a line break.
 
     ,
 
