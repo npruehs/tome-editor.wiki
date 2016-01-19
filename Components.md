@@ -5,7 +5,7 @@ Clearly, this composition of fields might seem rather arbitrary in some cases, w
 
 ## Adding Components
 
-Before you can assign fields to components, you need to create any components in the Components window.
+Before you can assign fields to components, you need to create some in the Components window.
 
 1. In the main window, click _Fields > Manage Components..._
 1. In the Components window, click _Components > New Component..._
