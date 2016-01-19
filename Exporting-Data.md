@@ -56,19 +56,19 @@ Finally, Tome will write the actual values of all of your record fields by apply
 
 ### Export Record Delimiter (.texportrd)
 
-As most text-based data formats require records to be separated from each other by one or more delimiter characters, you may specify your delimiter string in the forth file. This will be inserted after each record except for the last one. In our JSON example, this file contains just a single comma and a line break.
+As most text-based data formats require records to be separated from each other by one or more delimiter characters, you may specify your delimiter string in this additional file. This will be inserted after each record except for the last one. In our JSON example, this file contains just a single comma and a line break.
 
     ,
     
 ### Export Field Value Delimiter (.texportvd)
 
-Just as for records, field values often require to be separated from each other by one or more delimiter characters. You may specify your delimiter string in the fifth file. This will be inserted after each field value of the same record, except for the last one. Again, in our JSON example, this file contains just a single comma and a line break.
+Just as for records, field values often require to be separated from each other by one or more delimiter characters. This will be inserted after each field value of the same record, except for the last one. Again, in our JSON example, this file contains just a single comma and a line break.
 
     ,
 
 ### Export Component Delimiter (.texportvd)
 
-The same goes for components. In most cases, these require to be separated from each other by one or more delimiter characters as well. You may specify your delimiter string in the seventh file. This will be inserted after each component of the same record, except for the last one. Again, in our JSON example, this file contains just a single comma and a line break.
+The same goes for components. In most cases, these require to be separated from each other by one or more delimiter characters as well. This will be inserted after each component of the same record, except for the last one. Again, in our JSON example, this file contains just a single comma and a line break.
 
     ,
 
