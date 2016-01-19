@@ -36,7 +36,7 @@ An internal unique field identifier will automatically be generated from your fi
 
 Field definitions can be edited in the Field Definitions window:
 
-1. In the main window, click _Fields > Field Definitions..._
+1. In the main window, click _Fields > Manage Field Definitions..._
 1. In the Field Definitions window, double-click any field.
 1. Change name, type, default value and description as desired.
 1. Click _OK_.
@@ -47,6 +47,6 @@ Note that changing the type a field might invalidate the data of any records usi
 
 Existing field definitions can be removed in the Field Definitions window as follows:
 
-1. In the main window, click _Fields > Field Definitions..._
+1. In the main window, click _Fields > Manage Field Definitions..._
 1. In the Field Definitions window, select any field.
 1. Click Fields > _Delete Field_.
