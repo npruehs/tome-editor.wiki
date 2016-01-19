@@ -2,7 +2,7 @@
 
 [Home](https://github.com/npruehs/tome-editor/wiki)
 
-### Using Tome
+### Manual
 
 1. [Introduction](https://github.com/npruehs/game-data-editor/wiki/Introduction)
 1. [Getting Started](https://github.com/npruehs/game-data-editor/wiki/Getting-Started)
@@ -14,6 +14,6 @@
 1. [Importing Fields From Source](https://github.com/npruehs/game-data-editor/wiki/Importing-Fields-From-Source-Code)
 1. [Game Configurations](https://github.com/npruehs/game-data-editor/wiki/Game-Configurations)
 
-### Developing Tome
+### Development
 
 1. [Adding Custom Datatypes](https://github.com/npruehs/game-data-editor/wiki/Adding-Custom-Datatypes)
