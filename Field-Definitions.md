@@ -11,9 +11,11 @@ Currently, Tome supports the following basic data types:
 * **Reference.** Reference to another record of data (e.g. projectile fired by a weapon).
 * **String.** Series of Unicode characters.
 
-More data types, such as enums or lists, will be added in future releases.
-
 In [records](https://github.com/npruehs/tome-editor/wiki/Data-Records), fields are associated with values to make up the actual data of your game.
+
+You can also define your own custom [enumerations](https://github.com/npruehs/tome-editor/wiki/Custom-Data-Types).
+
+Lists will be added in a future release.
 
 ## Adding Fields
 
