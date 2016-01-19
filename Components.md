@@ -21,6 +21,8 @@ After having added one or more components, you can specify their fields in the F
 
 Whenever you edit a record, all fields of the same component are now added or removed at once.
 
+![Custom Type](https://github.com/npruehs/tome-editor/blob/develop/Doc/Manual/Images/RecordWithComponents.png)
+
 > For Tome, components don't have any more impact right now. However, your game engine may need the assignment of fields to components, and thus they are handled by [export templates](https://github.com/npruehs/tome-editor/wiki/Exporting-Data) as well.
 
 ## Deleting Components
