@@ -36,3 +36,5 @@ The current Tome project can be saved as follows:
 1. Click _File > Save Project._
 
 When saving the current project, all changes to field definitions and records will be written to disk.
+
+Next: [Field Definitions](https://github.com/npruehs/game-data-editor/wiki/Field-Definitions)
