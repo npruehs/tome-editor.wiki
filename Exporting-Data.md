@@ -128,3 +128,5 @@ After having added the export template to your project file, it will be availabl
 1. Select the template to export the data with.
 1. Specify an output file.
 1. Click _Save_.
+
+Next: [Game Configurations](https://github.com/npruehs/game-data-editor/wiki/Game-Configurations)
