@@ -19,7 +19,21 @@ Now, your new type will be available when creating new fields, providing combo b
 
 > Enumerations are much less error-prone for designers than strings. Whenever you've got a limited set of values, such as armor types (e.g. mail, leather, cloth), prefer enumerations over strings.
 
-![Custom Type](https://github.com/npruehs/tome-editor/blob/develop/Doc/Manual/Images/CustomType.png)
+![Custom Type](https://github.com/npruehs/tome-editor/blob/develop/Doc/Manual/Images/Enumeration.png)
+
+## Adding Lists
+
+You can also create your own list types.
+
+1. In the main window, click _Fields > Manage Custom Types..._
+1. In the Custom Types window, click _Custom Types > New List..._
+1. In the List window, specify a name and and item type for the new list type.
+1. Close the List window by clicking _OK_.
+1. Close the Custom Types window.
+
+> Nested lists are not supported.
+
+![Custom Type](https://github.com/npruehs/tome-editor/blob/develop/Doc/Manual/Images/List.png)
 
 ## Editing Types
 
