@@ -11,3 +11,5 @@ To get a basic understanding of how to work with the Tome, we suggest you take a
 1. Select _Tome Example Project.tproj_.
 
 You can now take a look around and follow the next sections of this manual with some reasonable example data instead of just staring at blank windows.
+
+Next: [Window Overview](https://github.com/npruehs/game-data-editor/wiki/Window-Overview)
