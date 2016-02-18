@@ -4,12 +4,12 @@ In Tome, you can create your own enumerations and specify their values.
 
 More custom data types, such as limited strings or number intervals will be added in a future release.
 
-## Adding Types
+## Adding Enumerations
 
-In order to use a custom type for your game, you need to create one first.
+In order to use an enumeration for your game, you need to create one first.
 
 1. In the main window, click _Fields > Manage Custom Types..._
-1. In the Custom Types window, click _Custom Types > New Custom Type..._
+1. In the Custom Types window, click _Custom Types > New Enumeration..._
 1. In the Enumeration window, specify a name for the new type.
 1. In same window, click _New Member_ to add values to the enumeration.
 1. After you have added all values, close the Enumeration window by clicking _OK_.
