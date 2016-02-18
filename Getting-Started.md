@@ -4,7 +4,7 @@ The [latest release build](https://github.com/npruehs/tome-editor/releases) can 
 
 ## Example Project
 
-To get a basic understanding of how to work with the Tome, we suggest you take a look at the example project shipped with the editor:
+To get a basic understanding of how to work with the Tome, we suggest you take a look at the example project [also available at the Releases page](https://github.com/npruehs/tome-editor/releases):
 
 1. Click _File > Open Project_.
 1. Navigate to your _Tome_ directory.
