@@ -50,3 +50,5 @@ Existing field definitions can be removed in the Field Definitions window as fol
 1. In the main window, click _Fields > Manage Field Definitions..._
 1. In the Field Definitions window, select any field.
 1. Click Fields > _Delete Field_.
+
+Next: [Data Records](https://github.com/npruehs/game-data-editor/wiki/Data-Records)
