@@ -26,4 +26,4 @@ Existing records can be removed at any time from the main window:
 1. In the main window, select any record.
 1. Click _Records > Delete Record_.
 
-Next: [Exporting Data](https://github.com/npruehs/game-data-editor/wiki/Exporting-Data)
+Next: [Custom Types](https://github.com/npruehs/tome-editor/wiki/Custom-Data-Types)
