@@ -54,6 +54,24 @@ Finally, Tome will write the actual values of all of your record fields by apply
 
           "$FIELD_ID$": "$FIELD_VALUE$"
 
+### Export List Template (.texportl)
+
+If your field is of a list type, three different field value templates are applied. Again, you can use the `$FIELD_ID$`, `$FIELD_TYPE$` and `$FIELD_VALUE$` placeholders:
+
+          "$FIELD_ID$": [$FIELD_VALUE$]
+
+### Export List Item Template (.texportli)
+
+For each item in the list, the list item template is applied, replacing the `$LIST_ITEM$` placeholder with the actual list item value:
+
+    "$LIST_ITEM$"
+
+### Export List Item Delimiter Template (.texportld)
+
+Tome inserts the list item delimiter template between each pair of list items:
+
+    ,
+
 ### Export Record Delimiter (.texportrd)
 
 As most text-based data formats require records to be separated from each other by one or more delimiter characters, you may specify your delimiter string in this additional file. This will be inserted after each record except for the last one. In our JSON example, this file contains just a single comma and a line break.
