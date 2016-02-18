@@ -22,3 +22,4 @@ Tome enforces this approach by allowing [records](https://github.com/npruehs/tom
 
 Tome prefers text files over binary files, for many reasons. First, text files improve collaboration and work well with source control management, because they can be easily split and merged by anyone. Next, if something's messed up, it is usually possible to fix the data without the help of additional tools. Finally, compared to Excel spreadsheets for instance, text is usually platform-independent - you can use them on any platform and easily serialize them and send them over the network.
 
+Next: [Getting Started](https://github.com/npruehs/game-data-editor/wiki/Getting-Started)
