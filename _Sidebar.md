@@ -14,6 +14,10 @@
 1. [Exporting Data](https://github.com/npruehs/game-data-editor/wiki/Exporting-Data)
 1. [Game Configurations](https://github.com/npruehs/game-data-editor/wiki/Game-Configurations)
 
+### Appendix
+
+1. [Error Codes](https://github.com/npruehs/game-data-editor/wiki/Error-Codes)
+
 ### Development
 
 1. [Adding Custom Datatypes](https://github.com/npruehs/game-data-editor/wiki/Adding-Custom-Datatypes)
