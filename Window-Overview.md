@@ -12,6 +12,6 @@ While you have any [record](https://github.com/npruehs/tome-editor/wiki/Data-Rec
 
 ## Error List
 
-The Error List at the window bottom will the results of any integrity checks you run.
+The Error List at the window bottom will the results of any [integrity checks](https://github.com/npruehs/tome-editor/wiki/Integrity-Checks) you run.
 
 Next: [Project Structure](https://github.com/npruehs/game-data-editor/wiki/Project-Structure)
