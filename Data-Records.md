@@ -30,11 +30,11 @@ Existing records can be removed at any time from the main window:
 
 ## Record Hierarchy
 
-You can drag and drop any record onto another record in the record tree in order make the first record a _child_ of the second one. Children will automatically inherit all fields of their _ancestors_ (their parent, and all parents of that parent), along with their values.
+You can drag and drop any record onto another record in the record tree in order make the first record a _child_ of the second one. Children will automatically _inherit_ all fields of their ancestors (their parent, and all parents of that parent), along with their values.
 
 Setting a field value of a child record will override the value of its parent. However, you can't remove any field that is inherited from a parent record.
 
-Records can't be made children of any of their _descendants_ (their children, and all children of these children).
+Records can't be made children of any of their descendants (their children, and all children of these children).
 
 If any record is removed, their children are removed as well.
 
