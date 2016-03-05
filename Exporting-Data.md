@@ -98,10 +98,10 @@ The same goes for components. In most cases, these require to be separated from 
 
 In order to make the above export template available in Tome, you need to add references to the template files to your Tome project file (.tproj). This is also the place to specify the name of your template, as it should be shown in the editor menu bar, as well as the default file extension of the exported files:
 
-    <?xml version="1.0" encoding="UTF-8"?>
-    <TomeProject>
+<?xml version="1.0" encoding="UTF-8"?>
+    <TomeProject Version="1">
         <Name>Tome Example Project</Name>
-        <Components />
+        <Components/>
         <FieldDefinitions>
             <Path>Tome Example Project</Path>
         </FieldDefinitions>
@@ -109,7 +109,12 @@ In order to make the above export template available in Tome, you need to add re
             <Path>Tome Example Project</Path>
         </Records>
         <RecordExportTemplates>
-            <Template>
+            <Template ExportAsTable="true">
+                <Name>CSV</Name>
+                <FileExtension>.csv</FileExtension>
+                <TypeMap/>
+            </Template>
+            <Template ExportAsTable="true">
                 <Name>HTML</Name>
                 <FileExtension>.html</FileExtension>
                 <TypeMap/>
@@ -123,9 +128,12 @@ In order to make the above export template available in Tome, you need to add re
                 <Name>Slash XML</Name>
                 <FileExtension>.blueprints.xml</FileExtension>
                 <TypeMap>
+                    <Mapping TomeType="Armor Type" ExportedType="FantasyGame.Data.ArmorType"/>
                     <Mapping TomeType="Boolean" ExportedType="System.Boolean"/>
                     <Mapping TomeType="Color" ExportedType="System.String"/>
+                    <Mapping TomeType="Damage Type" ExportedType="FantasyGame.Data.DamageType"/>
                     <Mapping TomeType="Integer" ExportedType="System.Int32"/>
+                    <Mapping TomeType="Movement Type" ExportedType="FantasyGame.Data.MovementType"/>
                     <Mapping TomeType="Real" ExportedType="System.Single"/>
                     <Mapping TomeType="Reference" ExportedType="System.String"/>
                     <Mapping TomeType="String" ExportedType="System.String"/>
@@ -137,10 +145,11 @@ In order to make the above export template available in Tome, you need to add re
                 <TypeMap/>
             </Template>
         </RecordExportTemplates>
-        <Types />
     </TomeProject>
 
 Because almost every game engine has their own name for the basic data types, you may specify a _type map_ for automatically replacing Tome data type names by the ones of your engine.
+
+Sometimes, you want to export the data in some table format (such as CSV or HTML). Setting the ExportAsTable attribute of the Template element will cause Tome to add empty field entries for any fields not used by a record.
 
 ## Exporting Data
 
