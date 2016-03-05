@@ -30,16 +30,16 @@ Existing records can be removed at any time from the main window:
 
 ## Record Hierarchy
 
-You can drag and drop any record onto another record in the record tree in order make the first record a _child _of the second one. Children will automatically inherit all fields of their ancestors (their parent, and all parents of that parent), along with their values.
+You can drag and drop any record onto another record in the record tree in order make the first record a _child_ of the second one. Children will automatically inherit all fields of their _ancestors_ (their parent, and all parents of that parent), along with their values.
 
 Setting a field value of a child record will override the value of its parent. However, you can't remove any field that is inherited from a parent record.
 
-Records can't be made children of any of their descendants (their children, and all children of these children).
+Records can't be made children of any of their _descendants_ (their children, and all children of these children).
 
 If any record is removed, their children are removed as well.
 
 If any record field is removed, it is removed from all of their descendants as well.
 
-In order to unparent a record, making it another root of the hierarchy again, just drag and drop it at any white space in the record tree.
+In order to _unparent_ a record, making it another root of the hierarchy again, just drag and drop it at any white space in the record tree.
 
 Next: [Components](https://github.com/npruehs/tome-editor/wiki/Components)
