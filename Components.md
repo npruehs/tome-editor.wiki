@@ -32,3 +32,5 @@ You can delete existing components as follows:
 1. In the main window, click _Fields > Manage Components..._
 1. Select the component to delete.
 1. Click _Components > Delete Component_.
+
+Next: [Custom Types](https://github.com/npruehs/tome-editor/wiki/Custom-Data-Types)
