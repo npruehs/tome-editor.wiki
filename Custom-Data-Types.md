@@ -4,6 +4,8 @@ In Tome, you can create your own enumerations and specify their values.
 
 The Custom Types window will show you all types you've defined for your project. For enumerations, it will also show the members of the respective enumeration. For lists, it will show you the type of the list items.
 
+![Custom Types](https://github.com/npruehs/tome-editor/blob/develop/Doc/Manual/Images/CustomTypes.png)
+
 More custom data types, such as limited strings or number intervals will be added in a future release.
 
 ## Adding Enumerations
