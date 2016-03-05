@@ -40,6 +40,6 @@ If any record is removed, their children are removed as well.
 
 If any record field is removed, it is removed from all of their descendants as well.
 
-In order to _unparent_ a record, making it another root of the hierarchy again, just drag and drop it at any white space in the record tree.
+In order to _unparent_ a record, just drag and drop it at any white space in the record tree, making it another root of the hierarchy again.
 
 Next: [Components](https://github.com/npruehs/tome-editor/wiki/Components)
