@@ -12,7 +12,7 @@
 1. [Data Records](https://github.com/npruehs/game-data-editor/wiki/Data-Records)
 1. [Components](https://github.com/npruehs/game-data-editor/wiki/Components)
 1. [Custom Types](https://github.com/npruehs/tome-editor/wiki/Custom-Data-Types)
-1. [Integrity Checks]((https://github.com/npruehs/tome-editor/wiki/Integrity-Checks)
+1. [Integrity Checks](https://github.com/npruehs/tome-editor/wiki/Integrity-Checks)
 1. [Exporting Data](https://github.com/npruehs/game-data-editor/wiki/Exporting-Data)
 1. [Game Configurations](https://github.com/npruehs/game-data-editor/wiki/Game-Configurations)
 
