@@ -17,7 +17,3 @@
 ### Appendix
 
 1. [Error Codes](https://github.com/npruehs/game-data-editor/wiki/Error-Codes)
-
-### Development
-
-1. [Adding Custom Datatypes](https://github.com/npruehs/game-data-editor/wiki/Adding-Custom-Datatypes)
