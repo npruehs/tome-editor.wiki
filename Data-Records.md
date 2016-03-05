@@ -19,6 +19,8 @@ By double-clicking any field in the Record Table to the right, you can edit the 
 
 ![Edit Field Value](https://github.com/npruehs/tome-editor/blob/develop/Doc/Manual/Images/EditFieldValue.png)
 
+You can always revert the current field value to the value inherited from the record parent, if any, or to the default value of the field, otherwise.
+
 ## Deleting Records
 
 Existing records can be removed at any time from the main window:
