@@ -10,3 +10,5 @@ You can detect current project issues as follows:
 1. Observe all current project issues in the _Error List_ window.
 
 The error list will show all issues along with their severity, message and location in the project. You can also click on the help link in the Code column to learn more about an issue, why it is reported and how it can be fixed.
+
+Next: [Exporting Data](https://github.com/npruehs/game-data-editor/wiki/Exporting-Data)
