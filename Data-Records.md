@@ -28,4 +28,4 @@ Existing records can be removed at any time from the main window:
 1. In the main window, select any record.
 1. Click _Records > Delete Record_.
 
-Next: [Custom Types](https://github.com/npruehs/tome-editor/wiki/Custom-Data-Types)
+Next: [Components](https://github.com/npruehs/tome-editor/wiki/Components)
