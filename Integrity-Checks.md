@@ -1,0 +1,12 @@
+While working on large-scale projects, it can be hard to keep track all custom fields and references used by all records. Imagine you've defined a custom type, and many fields are using that type. Now, removing that custom type would invalidate all of these fields.
+
+In Tome, you can run _integrity checks_ in order to discover broken references and other issues that might arise while refactoring or cleaning up your project.
+
+## Running Integrity Checks
+
+You can detect current project issues as follows:
+
+1. In the main window, click _Analyze > Run Integrity Checks..._
+1. Observe all current project issues in the _Error List_ window.
+
+The error list will show all issues along with their severity, message and location in the project. You can also click on the help link in the Code column to learn more about an issue, why it is reported and how it can be fixed.
