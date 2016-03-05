@@ -149,7 +149,7 @@ In order to make the above export template available in Tome, you need to add re
 
 Because almost every game engine has their own name for the basic data types, you may specify a _type map_ for automatically replacing Tome data type names by the ones of your engine.
 
-Sometimes, you want to export the data in some table format (such as CSV or HTML). Setting the ExportAsTable attribute of the Template element will cause Tome to add empty field entries for any fields not used by a record.
+Sometimes, you want to export the data in some table format (such as CSV or HTML). Setting the `ExportAsTable` attribute of the Template element will cause Tome to add empty field entries for any fields not used by a record.
 
 ## Exporting Data
 
