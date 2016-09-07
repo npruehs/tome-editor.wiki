@@ -42,4 +42,12 @@ If any record field is removed, it is removed from all of their descendants as w
 
 In order to _unparent_ a record, just drag and drop it at any white space in the record tree, making it another root of the hierarchy again.
 
+## Reverting Records
+
+Just like fields can be reverted to the value inherited from the record parent or to the default value of the field, so can whole records. Reverting a record has the same effect as reverting all of its fields individually.
+
+1. In the main window, select any record.
+1. Click _Records > Revert Record_.
+1. Click Yes.
+
 Next: [Components](https://github.com/npruehs/tome-editor/wiki/Components)
