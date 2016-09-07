@@ -76,6 +76,26 @@ Tome inserts the list item delimiter template between each pair of list items:
 
     ,
 
+### Export Map Template (.texportm)
+
+If your field is of a map type, three different field value templates are applied. Again, you can use the `$FIELD_ID$`, `$FIELD_TYPE$` and `$FIELD_VALUE$` placeholders:
+
+                "$FIELD_ID$": {
+        $FIELD_VALUE$
+                }
+
+### Export Map Item Template (.texportmi)
+
+For each key-value pair in the map, the map item template is applied, replacing the `$FIELD_KEY$` and `$FIELD_VALUE$` placeholders with the actual values:
+
+                "$FIELD_KEY$": "$FIELD_VALUE$"
+
+### Export Map Item Delimiter Template (.texportlm)
+
+Tome inserts the map item delimiter template between the key-value pairs:
+
+    ,
+
 ### Export Record Delimiter (.texportrd)
 
 As most text-based data formats require records to be separated from each other by one or more delimiter characters, you may specify your delimiter string in this additional file. This will be inserted after each record except for the last one. In our JSON example, this file contains just a single comma and a line break.
