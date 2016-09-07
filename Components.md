@@ -25,7 +25,7 @@ Whenever you edit a record, all fields of the same component are now added or re
 
 ![Record With Components](https://github.com/npruehs/tome-editor/blob/develop/Doc/Manual/Images/RecordWithComponents.png)
 
-> For Tome, components don't have any more impact right now. However, your game engine may need the assignment of fields to components, and thus they are handled by [export templates](https://github.com/npruehs/tome-editor/wiki/Exporting-Data) as well.
+Whenever you add a new field to a component, that field will automatically be added to all records that have _all_ existing fields of that component.
 
 ## Deleting Components
 
