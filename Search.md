@@ -25,3 +25,5 @@ Finally, you can also find all references to one of your records:
 1. In the main window, select any record in the [Records Tree](https://github.com/npruehs/tome-editor/wiki/Window-Overview#records-tree).
 1. Click _Records > Find Usages..._
 1. Observe all records referencing the selected record being shown in the _Search Results_ window.
+
+Next: [Integrity Checks](https://github.com/npruehs/tome-editor/wiki/Integrity-Checks)
