@@ -4,7 +4,7 @@ Exporting your data in any arbitrary format is what makes Tome really useful com
 
 Tome needs to know how to export your data. You specify your custom output format by creating a bunch of template files that will be automatically injected and filled where appropriate by Tome. Special placeholder strings will be filled with your actual data.
 
-We are using multiple file templates instead of just one, because we've had a bad experience with separating templates from each other in text-based formats. For example, [Resharper](http://www.jetbrains.com/resharper/) code templates are stored in XML files, which require the templates themselves to be escaped in strange manners, turning these template files hard to read and edit.
+We are using multiple file templates instead of just one, because we've had a bad experience with separating templates from each other in text-based formats. For example, [Resharper](http://www.jetbrains.com/resharper/) code templates are stored in XML files, which require the templates themselves to be escaped in strange manners, turning these template files hard to read and edit. Also, splitting templates up into multiple files supports one of the goals of Tome, improved collaboration.
 
 Because this is a rather abstract topic, we'll walk through a JSON export template as example. The following sections will describe each of the template files in detail.
 
