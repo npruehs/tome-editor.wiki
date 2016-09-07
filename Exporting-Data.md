@@ -173,6 +173,8 @@ Because almost every game engine has their own name for the basic data types, yo
 
 Sometimes, you want to export the data in some table format (such as CSV or HTML). Setting the `ExportAsTable` attribute of the Template element will cause Tome to add empty field entries for any fields not used by a record.
 
+Note that records without any fields are not exported. Consequently, records whose parents don't have any fields will have their parent id reset for the export.
+
 ## Exporting Data
 
 After having added the export template to your project file, it will be available from the Export menu:
