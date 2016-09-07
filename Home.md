@@ -6,8 +6,10 @@ Tome solves two problems that arise with every new game you build: First, you ca
 
 * Creating data field definitions including constraints
 * Editing record values conveniently with tooltips and validation
-* Creating custom data types such as enumerations and lists
+* Creating custom data types such as enumerations, lists and maps
 * Combining fields into components
 * Hierarchical record structure with inherited fields
 * Arbitrary output data formats through templates
 * Splitting data up into multiple files for improved collaboration
+* Run integrity checks to verify all your data
+* Advanced search features, such as finding all references to a specific record
