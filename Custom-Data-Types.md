@@ -71,4 +71,4 @@ Custom types can be deleted again from the Custom Types window.
 
 > Note that changing or deleting a type might invalidate any records using that type.
 
-Next: [Integrity Checks](https://github.com/npruehs/tome-editor/wiki/Integrity-Checks)
+Next: [Search](https://github.com/npruehs/tome-editor/wiki/Search)
