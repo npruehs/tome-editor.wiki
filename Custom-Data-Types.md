@@ -31,13 +31,25 @@ You can also create your own list types.
 
 1. In the main window, click _Fields > Manage Custom Types..._
 1. In the Custom Types window, click _Custom Types > New List..._
-1. In the List window, specify a name and and item type for the new list type.
+1. In the List window, specify a name and an item type for the new list type.
 1. Close the List window by clicking _OK_.
 1. Close the Custom Types window.
 
 > Nested lists are not supported.
 
 ![List Window](https://github.com/npruehs/tome-editor/blob/develop/Doc/Manual/Images/List.png)
+
+## Adding Maps
+
+Since Tome 0.5, you can also create your own map types.
+
+1. In the main window, click _Fields > Manage Custom Types..._
+1. In the Custom Types window, click _Custom Types > New Map..._
+1. In the Map window, specify a name, key type and value type for the new map type.
+1. Close the Map window by clicking _OK_.
+1. Close the Custom Types window.
+
+> Nested maps are not supported.
 
 ## Editing Types
 
