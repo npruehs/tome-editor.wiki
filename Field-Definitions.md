@@ -10,6 +10,7 @@ Currently, Tome supports the following basic data types:
 * **Real.** Single-precision floating-point number.
 * **Reference.** Reference to another record of data (e.g. projectile fired by a weapon).
 * **String.** Series of Unicode characters.
+* **Vector.** Two- or three-dimensional vectors with integer or floating-point numbers.
 
 In [records](https://github.com/npruehs/tome-editor/wiki/Data-Records), fields are associated with values to make up the actual data of your game.
 
