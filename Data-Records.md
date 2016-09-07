@@ -6,7 +6,7 @@ New data records can be added to your game as follows:
 
 1. In the main window, click _Records > New Record..._
 1. Enter a name for the new record.
-1. Specify the fields to be used for the new record.
+1. Specify the fields and/or components to be used for the new record.
 1. Click _OK_.
 
 ![New Record](https://github.com/npruehs/tome-editor/blob/develop/Doc/Manual/Images/NewRecord.png)
