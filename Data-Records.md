@@ -21,6 +21,22 @@ By double-clicking any field in the Record Table to the right, you can edit the 
 
 You can always revert the current field value to the value inherited from the record parent, if any, or to the default value of the field, otherwise.
 
+## Reverting Records
+
+Just like fields can be reverted to the value inherited from the record parent or to the default value of the field, so can whole records. Reverting a record has the same effect as reverting all of its fields individually.
+
+1. In the main window, select any record.
+1. Click _Records > Revert Record_.
+1. Click Yes.
+
+## Duplicating Records
+
+Records can be duplicated to avoid time-consuming copying & pasting. Duplicating a record will create a new record with the parent and the same field values.
+
+1. In the main window, select any record.
+1. Click _Records > Duplicate Record_.
+1. Specify a name for the new record and click Ok.
+
 ## Deleting Records
 
 Existing records can be removed at any time from the main window:
@@ -41,13 +57,5 @@ If any record is removed, their children are removed as well.
 If any record field is removed, it is removed from all of their descendants as well.
 
 In order to _unparent_ a record, just drag and drop it at any white space in the record tree, making it another root of the hierarchy again.
-
-## Reverting Records
-
-Just like fields can be reverted to the value inherited from the record parent or to the default value of the field, so can whole records. Reverting a record has the same effect as reverting all of its fields individually.
-
-1. In the main window, select any record.
-1. Click _Records > Revert Record_.
-1. Click Yes.
 
 Next: [Components](https://github.com/npruehs/tome-editor/wiki/Components)
