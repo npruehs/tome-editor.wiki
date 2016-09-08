@@ -51,6 +51,8 @@ Since Tome 0.5, you can also create your own map types.
 
 > Nested maps are not supported.
 
+![Map Window](https://github.com/npruehs/tome-editor/blob/develop/Doc/Manual/Images/Map.png)
+
 ## Editing Types
 
 You can modify existing custom types later, adding or removing values.
