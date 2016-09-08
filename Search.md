@@ -18,6 +18,8 @@ You can also find all usages of one of your fields:
 1. Click _Fields > Find Usages..._
 1. Observe all records with the selected field being shown in the _Search Results_ window.
 
+![Find Usages](https://github.com/npruehs/tome-editor/blob/develop/Doc/Manual/Images/FindUsages.png)
+
 ## Finding Usages of Records
 
 Finally, you can also find all references to one of your records:
