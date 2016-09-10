@@ -1,3 +1,7 @@
+<p align="center">
+<img src="https://raw.githubusercontent.com/npruehs/tome-editor/develop/Media/Icons/Tome_256x256.png" alt="Tome" />
+</p>
+
 Usually, in game development, providing and updating the game data is up to the game system designers and balancing designers. No matter which game you're working on, whether it's a role-playing game, a strategy game, a MOBA or a clone of Clash of Clans - it's these guys who spend weeks and months in huge spreadsheets, tweaking each and every single value of your game. The engineers in turn need to import all of this data into the game engine.
 
 This data-driven approach facilitates quick iteration, ultimately resulting in a better game.
