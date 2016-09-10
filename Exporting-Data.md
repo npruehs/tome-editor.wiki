@@ -52,17 +52,29 @@ As most text-based data formats require records to be separated from each other 
 
     ,
 
+### Export Field Value Template (.texportv)
+
+Next, Tome will write the actual values of all of your record fields by applying your field value template. The placeholders `$FIELD_ID$`, `$FIELD_TYPE$` and `$FIELD_VALUE$` will automatically be replaced:
+
+          "$FIELD_ID$": "$FIELD_VALUE$"
+
+### Export Field Value Delimiter (.texportvd)
+
+Just as for records, field values often require to be separated from each other by one or more delimiter characters. This will be inserted after each field value of the same record, except for the last one. Again, in our JSON example, this file contains just a single comma and a line break.
+
+    ,
+
 ### Export Component Template (.texportc)
 
 In case you are exporting record components, Tome will apply this template for each component that contains at least one field used by the record.
 
                 "$COMPONENT_NAME$"
 
-### Export Field Value Template (.texportv)
+### Export Component Delimiter (.texportcd)
 
-Finally, Tome will write the actual values of all of your record fields by applying your field value template. The placeholders `$FIELD_ID$`, `$FIELD_TYPE$` and `$FIELD_VALUE$` will automatically be replaced:
+The same goes for components. In most cases, these require to be separated from each other by one or more delimiter characters as well. This will be inserted after each component of the same record, except for the last one. Again, in our JSON example, this file contains just a single comma and a line break.
 
-          "$FIELD_ID$": "$FIELD_VALUE$"
+    ,
 
 ### Export List Template (.texportl)
 
@@ -99,20 +111,6 @@ For each key-value pair in the map, the map item template is applied, replacing 
 ### Export Map Item Delimiter Template (.texportlm)
 
 Tome inserts the map item delimiter template between the key-value pairs:
-
-    ,
-
-
-    
-### Export Field Value Delimiter (.texportvd)
-
-Just as for records, field values often require to be separated from each other by one or more delimiter characters. This will be inserted after each field value of the same record, except for the last one. Again, in our JSON example, this file contains just a single comma and a line break.
-
-    ,
-
-### Export Component Delimiter (.texportcd)
-
-The same goes for components. In most cases, these require to be separated from each other by one or more delimiter characters as well. This will be inserted after each component of the same record, except for the last one. Again, in our JSON example, this file contains just a single comma and a line break.
 
     ,
 
