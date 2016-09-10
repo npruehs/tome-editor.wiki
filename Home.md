@@ -13,3 +13,4 @@ Tome solves two problems that arise with every new game you build: First, you ca
 * Splitting data up into multiple files for improved collaboration
 * Run integrity checks to verify all your data
 * Advanced search features, such as finding all references to a specific record
+* Command line support for exporting data without showing a GUI
