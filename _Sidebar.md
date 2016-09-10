@@ -1,10 +1,8 @@
 # Contents
 
-[Home](https://github.com/npruehs/tome-editor/wiki)
-
 ### Manual
 
-1. [Introduction](https://github.com/npruehs/game-data-editor/wiki/Introduction)
+1. [Introduction](https://github.com/npruehs/game-data-editor/wiki)
 1. [Getting Started](https://github.com/npruehs/game-data-editor/wiki/Getting-Started)
 1. [Window Overview](https://github.com/npruehs/game-data-editor/wiki/Window-Overview)
 1. [Project Structure](https://github.com/npruehs/game-data-editor/wiki/Project-Structure)
