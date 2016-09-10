@@ -72,7 +72,7 @@ In case you are exporting record components, Tome will apply this template for e
 
 ### Export Component Delimiter (.texportcd)
 
-The same goes for components. In most cases, these require to be separated from each other by one or more delimiter characters as well. This will be inserted after each component of the same record, except for the last one. Again, in our JSON example, this file contains just a single comma and a line break.
+In most cases, components require to be separated from each other by one or more delimiter characters as well. This will be inserted after each component of the same record, except for the last one. Again, in our JSON example, this file contains just a single comma and a line break.
 
     ,
 
