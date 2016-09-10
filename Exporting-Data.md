@@ -46,6 +46,12 @@ If your game engine needs fields to be organized as components, you can insert t
             "parent_id": "$RECORD_PARENT$"
         }
 
+### Export Record Delimiter (.texportrd)
+
+As most text-based data formats require records to be separated from each other by one or more delimiter characters, you may specify your delimiter string in this additional file. This will be inserted after each record except for the last one. In our JSON example, this file contains just a single comma and a line break.
+
+    ,
+
 ### Export Component Template (.texportc)
 
 In case you are exporting record components, Tome will apply this template for each component that contains at least one field used by the record.
@@ -96,11 +102,7 @@ Tome inserts the map item delimiter template between the key-value pairs:
 
     ,
 
-### Export Record Delimiter (.texportrd)
 
-As most text-based data formats require records to be separated from each other by one or more delimiter characters, you may specify your delimiter string in this additional file. This will be inserted after each record except for the last one. In our JSON example, this file contains just a single comma and a line break.
-
-    ,
     
 ### Export Field Value Delimiter (.texportvd)
 
