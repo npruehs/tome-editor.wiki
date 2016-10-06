@@ -1,4 +1,14 @@
-Tome allows you to _find usages_ of custom types, fields and records in your project.
+Tome allows you to find records or _usages_ of custom types, fields and records in your project.
+
+## Finding Records
+
+If you're looking for a specific record or set of records, you can search for all records whose ids and/or display names contain a sequence of characters as follows:
+
+1. In the main window, click _Records > Find Record..._ to open the Find Record window.
+1. Specify any sequence of characters.
+1. Click _OK_.
+
+Searching for records is not case-sensitive.
 
 ## Finding Usages of Custom Types
 
