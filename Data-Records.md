@@ -68,4 +68,6 @@ You can manually edit the records file and add the attribute `ReadOnly="true"` t
 
 This can be useful to prevent users from accidentally editing root records.
 
+![Read-Only Records](https://github.com/npruehs/tome-editor/blob/develop/Doc/Manual/Images/ReadOnlyRecords.png)
+
 Next: [Components](https://github.com/npruehs/tome-editor/wiki/Components)
