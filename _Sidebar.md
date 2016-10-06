@@ -14,7 +14,6 @@
 1. [Integrity Checks](https://github.com/npruehs/tome-editor/wiki/Integrity-Checks)
 1. [Exporting Data](https://github.com/npruehs/game-data-editor/wiki/Exporting-Data)
 1. [Game Configurations](https://github.com/npruehs/game-data-editor/wiki/Game-Configurations)
-1. [Code Generation](https://github.com/npruehs/game-data-editor/wiki/Code-Generation)
 1. [Command Line Support](https://github.com/npruehs/game-data-editor/wiki/Command-Line-Support)
 
 ### Appendix
