@@ -173,7 +173,7 @@ In order to make the above export template available in Tome, you need to add re
         </RecordExportTemplates>
     </TomeProject>
 
-You need to explicitly state which types of nodes you want to be exported. Each template has `ExportRoots`, `ExportInnerNodes` and `ExportLeafs` attributes for this.
+You need to explicitly state which types of nodes you want to be exported. Each template has `ExportRoots`, `ExportInnerNodes` and `ExportLeafs` attributes for this. Note that you can exploit this feature for creating export templates that actually behave as _code generators_!
 
 Because almost every game engine has their own name for the basic data types, you may specify a _type map_ for automatically replacing Tome data type names by the ones of your engine.
 
