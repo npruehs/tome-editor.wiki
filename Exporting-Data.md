@@ -114,6 +114,12 @@ Tome inserts the map item delimiter template between the key-value pairs:
 
     ,
 
+## Special Handling Of Specific Fields
+
+In some cases, you want a handful of fields to be handled differently from others. For example, some XML data formats might require you to export a field as XML attribute, while all other data should be exported as XML elements.
+
+Tome allows you to use the `$FIELD_VALUE:yourfieldname$` placeholder to insert the value of `yourfieldname` at the specified place in your export template. The respective field will automatically be skipped when evaluating the `$RECORD_FIELDS$` placeholder.
+
 ## Adding Export Templates
 
 In order to make the above export template available in Tome, you need to add references to the template files to your Tome project file (.tproj). This is also the place to specify the name of your template, as it should be shown in the editor menu bar, as well as the default file extension of the exported files:
