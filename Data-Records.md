@@ -66,4 +66,6 @@ In order to _unparent_ a record, just drag and drop it at any white space in the
 
 You can manually edit the records file and add the attribute `ReadOnly="true"` to any records. Users won't be able to edit, revert, remove or reparent these records in Tome.
 
+This can be useful to prevent users from accidentally editing root records.
+
 Next: [Components](https://github.com/npruehs/tome-editor/wiki/Components)
