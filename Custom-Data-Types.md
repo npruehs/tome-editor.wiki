@@ -16,7 +16,7 @@ In order to use an enumeration for your game, you need to create one first.
 1. In the Custom Types window, click _Custom Types > New Enumeration..._
 1. In the Enumeration window, specify a name for the new type.
 1. In same window, click _New Member_ to add values to the enumeration.
-1. After you have added all values, close the Enumeration window by clicking _OK_.
+1. After you have added all values, specify the file to add the enumeration to and close the Enumeration window by clicking _OK_.
 1. Close the Custom Types window.
 
 Now, your new type will be available when creating new fields, providing combo boxes for specifying field values.
@@ -32,6 +32,7 @@ You can also create your own list types.
 1. In the main window, click _Fields > Manage Custom Types..._
 1. In the Custom Types window, click _Custom Types > New List..._
 1. In the List window, specify a name and an item type for the new list type.
+1. Specify the file to add the new list to.
 1. Close the List window by clicking _OK_.
 1. Close the Custom Types window.
 
@@ -46,6 +47,7 @@ Since Tome 0.5, you can also create your own map types.
 1. In the main window, click _Fields > Manage Custom Types..._
 1. In the Custom Types window, click _Custom Types > New Map..._
 1. In the Map window, specify a name, key type and value type for the new map type.
+1. Specify the file to add the new map to.
 1. Close the Map window by clicking _OK_.
 1. Close the Custom Types window.
 
