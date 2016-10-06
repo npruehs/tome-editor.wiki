@@ -39,8 +39,6 @@ The current Tome project can be saved as follows:
 
 When saving the current project, all changes to field definitions and records will be written to disk.
 
-Next: [Field Definitions](https://github.com/npruehs/game-data-editor/wiki/Field-Definitions)
-
 ## Adding/Removing Project Data Files
 
 You can add new or existing files to, or remove existing files from your project as follows:
@@ -54,3 +52,7 @@ Then, you may
 * Click _Add Existing..._ to add an existing data file to your project.
 * Click _Remove_ to remove the selected data file from your project. The file won't be deleted on disk.
 * Click _Navigate To..._ to open the folder containing the selected file in your Explorer or Finder.
+
+![Project Overview](https://github.com/npruehs/tome-editor/blob/develop/Doc/Manual/Images/ProjectOverview.png)
+
+Next: [Field Definitions](https://github.com/npruehs/game-data-editor/wiki/Field-Definitions)
