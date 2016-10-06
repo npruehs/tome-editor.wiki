@@ -62,4 +62,8 @@ If any record field is removed, it is removed from all of their descendants as w
 
 In order to _unparent_ a record, just drag and drop it at any white space in the record tree, making it another root of the hierarchy again.
 
+## Read-Only Records
+
+You can manually edit the records file and add the attribute `ReadOnly="true"` to any records. Users won't be able to edit, revert, remove or reparent these records in Tome.
+
 Next: [Components](https://github.com/npruehs/tome-editor/wiki/Components)
