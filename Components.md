@@ -9,6 +9,7 @@ Before you can assign fields to components, you need to create some in the Compo
 
 1. In the main window, click _Fields > Manage Components..._
 1. In the Components window, click _Components > New Component..._
+1. Specify which file to add the new component to.
 1. Enter a name for the new component and click _OK_.
 
 ![Components](https://github.com/npruehs/tome-editor/blob/develop/Doc/Manual/Images/Components.png)
