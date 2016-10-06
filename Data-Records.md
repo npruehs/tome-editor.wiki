@@ -66,8 +66,10 @@ In order to _unparent_ a record, just drag and drop it at any white space in the
 
 You can manually edit the records file and add the attribute `ReadOnly="true"` to any records. Users won't be able to edit, revert, remove or reparent these records in Tome.
 
-This can be useful to prevent users from accidentally editing root records.
+This can be useful to prevent users from accidentally editing root records. Read-only records will be highlighted in blue in the record tree.
 
 ![Read-Only Records](https://github.com/npruehs/tome-editor/blob/develop/Doc/Manual/Images/ReadOnlyRecords.png)
+
+Then, you can manually edit your project file and add the attribute `IgnoreReadOnly="true"` to the `TomeProject` element. This will allow you to edit read-only records in that project. By doing so, you can create a second project file referencing the same data files to be able to conveniently edit read-only records as a project owner.
 
 Next: [Components](https://github.com/npruehs/tome-editor/wiki/Components)
