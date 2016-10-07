@@ -6,8 +6,6 @@ The Custom Types window will show you all types you've defined for your project.
 
 ![Custom Types](https://github.com/npruehs/tome-editor/blob/develop/Doc/Manual/Images/CustomTypes.png)
 
-More custom data types, such as limited strings or number intervals will be added in a future release.
-
 ## Adding Enumerations
 
 In order to use an enumeration for your game, you need to create one first.
