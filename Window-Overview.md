@@ -8,6 +8,6 @@ The Records Tree to the left shows all [records](https://github.com/npruehs/tome
 
 ## Record Table
 
-While you have any [record](https://github.com/npruehs/tome-editor/wiki/Data-Records) selected in the Records Tree, the Record Table to the right will show all fields of that record, along with their respective values and a short description. You can double-click on any of these fields to change its value.
+While you have any [record](https://github.com/npruehs/tome-editor/wiki/Data-Records) selected in the Records Tree, the Record Table to the right will show all fields of that record, along with their respective values (and a short description, if turned on in the user settings). You can double-click on any of these fields to change its value.
 
 Next: [Project Structure](https://github.com/npruehs/game-data-editor/wiki/Project-Structure)
