@@ -59,8 +59,8 @@ You can modify existing custom types later, adding or removing values.
 
 1. In the main window, click _Fields > Manage Custom Types..._
 1. In the Custom Types window, double-click any existing type.
-1. Update your enumeration or list as desired.
-1. Close the Enumeration or List window by clicking _OK_.
+1. Update your custom type as desired.
+1. Close the window by clicking _OK_.
 1. Close the Custom Types window.
 
 ## Deleting Types
