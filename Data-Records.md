@@ -28,7 +28,7 @@ Just like fields can be reverted to the value inherited from the record parent o
 
 1. In the main window, select any record.
 1. Click _Records > Revert Record_.
-1. Click Yes.
+1. Click _Yes_.
 
 ![Revert Record](https://github.com/npruehs/tome-editor/blob/develop/Doc/Manual/Images/RevertRecord.png)
 
@@ -38,7 +38,7 @@ Records can be duplicated to avoid time-consuming copying & pasting. Duplicating
 
 1. In the main window, select any record.
 1. Click _Records > Duplicate Record_.
-1. Specify a name for the new record and click Ok.
+1. Specify a name for the new record and click _OK_.
 
 ![Duplicate Record](https://github.com/npruehs/tome-editor/blob/develop/Doc/Manual/Images/DuplicateRecord.png)
 
