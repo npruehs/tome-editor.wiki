@@ -2,7 +2,7 @@ Most projects will require more than the few built-in data types. A popular exam
 
 In Tome, you can create your own enumerations and specify their values.
 
-The Custom Types window will show you all types you've defined for your project. For enumerations, it will also show the members of the respective enumeration. For lists, it will show you the type of the list items.
+The Custom Types window will show you all types you've defined for your project. For enumerations, it will also show the members of the respective enumeration. For lists, it will show you the type of the list items, and for maps the key and value types.
 
 ![Custom Types](https://github.com/npruehs/tome-editor/blob/develop/Doc/Manual/Images/CustomTypes.png)
 
