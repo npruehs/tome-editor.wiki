@@ -122,62 +122,54 @@ Tome allows you to use the `$FIELD_VALUE:yourfieldname$` placeholder to insert t
 
 ## Adding Export Templates
 
-In order to make the above export template available in Tome, you need to add references to the template files to your Tome project file (.tproj). This is also the place to specify the name of your template, as it should be shown in the editor menu bar, as well as the default file extension of the exported files:
+In order to make the above export template available in Tome, you need create template files and add references to them in your Project Overview window.
+
+Export template files (.texport) specify the name of your template, as it should be shown in the editor menu bar, as well as the default file extension of the exported files:
 
     <?xml version="1.0" encoding="UTF-8"?>
-    <TomeProject Version="1">
-        <Name>Tome Example Project</Name>
-        <Components/>
-        <FieldDefinitions>
-            <Path>Tome Example Project</Path>
-        </FieldDefinitions>
-        <Records>
-            <Path>Tome Example Project</Path>
-        </Records>
-        <RecordExportTemplates>
-            <Template ExportAsTable="true" ExportLeafs="true">
-                <Name>CSV</Name>
-                <FileExtension>.csv</FileExtension>
-                <TypeMap/>
-            </Template>
-            <Template ExportAsTable="true" ExportLeafs="true">
-                <Name>HTML</Name>
-                <FileExtension>.html</FileExtension>
-                <TypeMap/>
-            </Template>
-            <Template ExportLeafs="true">
-                <Name>JSON</Name>
-                <FileExtension>.json</FileExtension>
-                <TypeMap/>
-            </Template>
-            <Template ExportLeafs="true">
-                <Name>Slash XML</Name>
-                <FileExtension>.blueprints.xml</FileExtension>
-                <TypeMap>
-                    <Mapping TomeType="Armor Type" ExportedType="FantasyGame.Data.ArmorType"/>
-                    <Mapping TomeType="Boolean" ExportedType="System.Boolean"/>
-                    <Mapping TomeType="Color" ExportedType="System.String"/>
-                    <Mapping TomeType="Damage Type" ExportedType="FantasyGame.Data.DamageType"/>
-                    <Mapping TomeType="Integer" ExportedType="System.Int32"/>
-                    <Mapping TomeType="Movement Type" ExportedType="FantasyGame.Data.MovementType"/>
-                    <Mapping TomeType="Real" ExportedType="System.Single"/>
-                    <Mapping TomeType="Reference" ExportedType="System.String"/>
-                    <Mapping TomeType="String" ExportedType="System.String"/>
-                </TypeMap>
-            </Template>
-            <Template ExportLeafs="true">
-                <Name>StarCraft II XML</Name>
-                <FileExtension>.xml</FileExtension>
-                <TypeMap/>
-            </Template>
-        </RecordExportTemplates>
-    </TomeProject>
+    <Template Version="2" ExportLeafs="true">
+        <Name>JSON</Name>
+        <FileExtension>.json</FileExtension>
+        <TypeMap/>
+        <IgnoredRecords/>
+        <IgnoredFields/>
+    </Template>
+
+When using an export template, Tome will look for all of the above other files with the same filename as your .texport (but with the above extensions).
 
 You need to explicitly state which types of nodes you want to be exported. Each template has `ExportRoots`, `ExportInnerNodes` and `ExportLeafs` attributes for this. Note that you can exploit this feature for creating export templates that actually behave as _code generators_!
 
 Because almost every game engine has their own name for the basic data types, you may specify a _type map_ for automatically replacing Tome data type names by the ones of your engine.
 
+    <?xml version="1.0" encoding="UTF-8"?>
+    <Template Version="2" ExportLeafs="true">
+        <Name>Slash XML</Name>
+        <FileExtension>.blueprints.xml</FileExtension>
+        <TypeMap>
+            <Mapping TomeType="Armor Type" ExportedType="FantasyGame.Data.ArmorType"/>
+            <Mapping TomeType="Boolean" ExportedType="System.Boolean"/>
+            <Mapping TomeType="Color" ExportedType="System.String"/>
+            <Mapping TomeType="Damage Type" ExportedType="FantasyGame.Data.DamageType"/>
+            <Mapping TomeType="Integer" ExportedType="System.Int32"/>
+            <Mapping TomeType="Movement Type" ExportedType="FantasyGame.Data.MovementType"/>
+            <Mapping TomeType="Real" ExportedType="System.Single"/>
+            <Mapping TomeType="Reference" ExportedType="System.String"/>
+            <Mapping TomeType="String" ExportedType="System.String"/>
+        </TypeMap>
+        <IgnoredRecords/>
+        <IgnoredFields/>
+    </Template>
+
 Sometimes, you want to export the data in some table format (such as CSV or HTML). Setting the `ExportAsTable` attribute of the Template element will cause Tome to add empty field entries for any fields not used by a record.
+
+    <?xml version="1.0" encoding="UTF-8"?>
+    <Template Version="2" ExportAsTable="true" ExportLeafs="true">
+        <Name>HTML</Name>
+        <FileExtension>.html</FileExtension>
+        <TypeMap/>
+        <IgnoredRecords/>
+        <IgnoredFields/>
+    </Template>
 
 You may also exclude specific records and/or fields from being exported. Inside the `IgnoredFields` and `IgnoredRecords` elements, add `Id` elements specifying the ids of the records and/or fields you want to ignore. If an ignored record has children, these children will be ignored as well.
 
