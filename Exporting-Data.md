@@ -10,7 +10,7 @@ Because this is a rather abstract topic, we'll walk through a JSON export templa
 
 ### Export File Template (.texportf)
 
-For each record data file in your project (.tdata), Tome will create a data file of your custom output format. It will write your file template, and replace the special placeholder string `$RECORDS$` with the actual record data (see below).
+Tome will create a data file of your custom output format. It will write your file template (.texportf), and replace the special placeholder string `$RECORDS$` with the actual record data (see below).
 
 An example JSON export file template might look like this:
 
