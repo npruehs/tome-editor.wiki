@@ -1,4 +1,4 @@
-The smallest unit of data in Tome is called a _field_. Each field has a name, a textual description, a specific type, a default value for that type, and optional value constraints.
+The smallest unit of data in Tome is called a _field_. Each field has a name, a textual description, a specific type and a default value for that type.
 
 ![Field Definitions](https://github.com/npruehs/tome-editor/blob/develop/Doc/Manual/Images/FieldDefinitions.png)
 
