@@ -104,13 +104,23 @@ In most cases, components require to be separated from each other by one or more
 
 ### Export List Template (.texportl)
 
-If your field is of a list type, three different field value templates are applied. Again, you can use the `$FIELD_ID$`, `$ITEM_TYPE$` and `$FIELD_VALUE$` placeholders:
+If your field is of a list type, three different field value templates are applied. This allows you to specify that lists should be exported differently than other field values. List templates allow the same placeholders as other values (.texportv).
+
+Example:
 
           "$FIELD_ID$": [$FIELD_VALUE$]
 
 ### Export List Item Template (.texportli)
 
 For each item in the list, the list item template is applied, replacing the `$LIST_ITEM$` placeholder with the actual list item value:
+
+Placeholder | Minimum Tome Version | Description
+----------- | -------------------- | -----------
+$FIELD_ID$ | | Unique ID of the list field.
+$ITEM_TYPE$ | | Name of the type of the list items, or matching value of the type map of the export template (see below).
+$LIST_ITEM$ | | Actual list item.
+
+Example:
 
     "$LIST_ITEM$"
 
