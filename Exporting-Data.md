@@ -120,9 +120,9 @@ For each item in the list, the list item template is applied, replacing the `$LI
 
 Placeholder | Minimum Tome Version | Description
 ----------- | -------------------- | -----------
-$FIELD_ID$ | | Unique ID of the list field.
-$ITEM_TYPE$ | | Name of the type of the list items, or matching value of the type map of the export template (see below).
-$LIST_ITEM$ | | Actual list item.
+$FIELD_ID$ | 0.3 | Unique ID of the list field.
+$ITEM_TYPE$ | 0.3 | Name of the type of the list items, or matching value of the type map of the export template (see below).
+$LIST_ITEM$ | 0.3 | Actual list item.
 
 Example:
 
@@ -148,7 +148,7 @@ For each key-value pair in the map, the map item template is applied.
 
 Placeholder | Minimum Tome Version | Description
 ----------- | -------------------- | -----------
-$FIELD_ID$ | | Unique ID of the list field.
+$FIELD_ID$ | 0.3 | Unique ID of the list field.
 $FIELD_KEY$ | 0.5 | Name of the type of the map keys, or matching value of the type map of the export template (see below).
 $FIELD_VALUE$ | 0.5 | Name of the type of the map values, or matching value of the type map of the export template (see below).
 
