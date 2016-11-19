@@ -61,7 +61,20 @@ As most text-based data formats require records to be separated from each other 
 
 ### Export Field Value Template (.texportv)
 
-Next, Tome will write the actual values of all of your record fields by applying your field value template. The placeholders `$FIELD_ID$`, `$FIELD_TYPE$` and `$FIELD_VALUE$` will automatically be replaced:
+Next, Tome will write the actual values of all of your record fields by applying your field value template. 
+
+Placeholder | Minimum Tome Version | Description
+----------- | -------------------- | -----------
+$FIELD_ID$ | | Unique ID of the field.
+$FIELD_TYPE$ | | Name of the type of the field, or matching value of the type map of the export template (see below).
+$FIELD_VALUE$ | | Value of the field.
+$FIELD_COMPONENT$ | | Name of the component the field belongs to.
+$FIELD_DISPLAY_NAME$ | | Editor display name of the field.
+$FIELD_DESCRIPTION$ | | Editor description of the field.
+$RECORD_DISPLAY_NAME$ | | Editor display name of the current record.
+$RECORD_ID$ | | Unique ID of the current record.
+
+Example:
 
           "$FIELD_ID$": "$FIELD_VALUE$"
 
