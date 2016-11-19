@@ -17,7 +17,7 @@ Placeholder | Minimum Tome Version | Description
 $APP_VERSION$ | 0.7 | Application version number (e.g. 0.6).
 $APP_VERSION_NAME$ | 0.7 | Application version name (e.g. Hydra).
 $EXPORT_TIME$ | 0.7 | UTC date and time of the export (ISO 8601).
-$RECORDS$ | | Applies .texportr file to all project records.
+$RECORDS$ | 0.3 | Applies .texportr file to all project records.
 
 An example JSON export file template might look like this:
 
@@ -36,9 +36,9 @@ Placeholder | Minimum Tome Version | Description
 ----------- | -------------------- | -----------
 $RECORD_COMPONENTS$ | 0.3 | Applies .texportc file to all record components.
 $RECORD_DISPLAY_NAME$ | 0.7 | Editor display name of the record.
-$RECORD_FIELDS$ | | Applies .texportv file to all record field values.
-$RECORD_ID$ | | Unique ID of the record.
-$RECORD_PARENT$ | | Unique ID of the parent of the record, or an empty string, if none.
+$RECORD_FIELDS$ | 0.3| Applies .texportv file to all record field values.
+$RECORD_ID$ | 0.3 | Unique ID of the record.
+$RECORD_PARENT$ | 0.4 | Unique ID of the parent of the record, or an empty string, if none.
 
 Example:
 
@@ -73,10 +73,10 @@ $FIELD_COMPONENT$ | 0.7 | Name of the component the field belongs to.
 $FIELD_DESCRIPTION$ | 0.7 | Editor description of the field.
 $FIELD_DISPLAY_NAME$ | 0.7 | Editor display name of the field.
 $FIELD_ID$ | 0.3 | Unique ID of the field.
-$FIELD_TYPE$ | | Name of the type of the field, or matching value of the type map of the export template (see below).
-$FIELD_VALUE$ | | Value of the field.
+$FIELD_TYPE$ | 0.3 | Name of the type of the field, or matching value of the type map of the export template (see below).
+$FIELD_VALUE$ | 0.3 | Value of the field.
 $RECORD_DISPLAY_NAME$ | 0.7 | Editor display name of the current record.
-$RECORD_ID$ | | Unique ID of the current record.
+$RECORD_ID$ | 0.3 | Unique ID of the current record.
 
 Example:
 
@@ -149,8 +149,8 @@ For each key-value pair in the map, the map item template is applied.
 Placeholder | Minimum Tome Version | Description
 ----------- | -------------------- | -----------
 $FIELD_ID$ | | Unique ID of the list field.
-$FIELD_KEY$ | | Name of the type of the map keys, or matching value of the type map of the export template (see below).
-$FIELD_VALUE$ | | Name of the type of the map values, or matching value of the type map of the export template (see below).
+$FIELD_KEY$ | 0.5 | Name of the type of the map keys, or matching value of the type map of the export template (see below).
+$FIELD_VALUE$ | 0.5 | Name of the type of the map values, or matching value of the type map of the export template (see below).
 
 Example:
 
