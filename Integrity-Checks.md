@@ -15,6 +15,6 @@ The error list will show all issues along with their severity, message and locat
 
 There's also a [full list of all issues](https://github.com/npruehs/tome-editor/wiki/Error-Codes) available that can be discovered by Tome.
 
-For convenience, in the user settings, you can turn on automatically running all integrity checks whenever you save the project.
+For convenience, in the user settings, you can turn on automatically running all integrity checks whenever you load or save the project.
 
 Next: [Exporting Data](https://github.com/npruehs/game-data-editor/wiki/Exporting-Data)
