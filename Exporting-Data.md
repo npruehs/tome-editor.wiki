@@ -12,6 +12,15 @@ Because this is a rather abstract topic, we'll walk through a JSON export templa
 
 Tome will create a data file of your custom output format. It will write your file template (.texportf), and replace the special placeholder string `$RECORDS$` with the actual record data (see below).
 
+Placeholders
+
+Placeholder | Minimum Tome Version | Description
+----------- | -------------------- | -----------
+$RECORDS$ | | Applies .texportr file to all project records.
+$APP_VERSION$ | | Application version number (e.g. 0.6).
+$APP_VERSION_NAME$ | | Application version name (e.g. Hydra).
+$EXPORT_TIME$ | | UTC date and time of the export (ISO 8601).
+
 An example JSON export file template might look like this:
 
     {
