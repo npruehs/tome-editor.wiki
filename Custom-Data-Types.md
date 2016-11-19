@@ -53,6 +53,20 @@ Since Tome 0.5, you can also create your own map types.
 
 ![Map Window](https://github.com/npruehs/tome-editor/blob/develop/Doc/Manual/Images/Map.png)
 
+## Adding Derived Types
+
+Since Tome 0.7, you can define your own types derived from built-in types such as Integer or String. Tome allows you to put special constraints on these derived types called _facets_. With type facets, you can specify the minimum value of an integer, the maximum length of a string, or the required parent of a record reference, just to name a few.
+
+When editing record field values, these facets will be shown in the textual description of the field, and will automatically be enforced by Tome. This allows you to increase data integrity throughout your project.
+
+1. In the main window, click _Fields > Manage Custom Types..._
+1. In the Custom Types window, click _Custom Types > New Derived Type..._
+1. In the Derived Type window, specify a name and a base type for the new derived type.
+1. Specify the file to add the new derived type to.
+1. Set any facet values for your new derived type, such as the minimum value.
+1. Close the Derived Type window by clicking _OK_.
+1. Close the Custom Types window.
+
 ## Editing Types
 
 You can modify existing custom types later, adding or removing values.
