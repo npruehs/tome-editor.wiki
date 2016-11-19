@@ -116,7 +116,7 @@ Example:
 
 ### Export List Item Template (.texportli)
 
-For each item in the list, the list item template is applied, replacing the `$LIST_ITEM$` placeholder with the actual list item value:
+For each item in the list, the list item template is applied.
 
 Placeholder | Minimum Tome Version | Description
 ----------- | -------------------- | -----------
