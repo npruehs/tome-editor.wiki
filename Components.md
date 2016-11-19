@@ -24,7 +24,7 @@ After having added one or more components, you can specify their fields in the F
 
 Whenever you edit a record, all fields of the same component are now added or removed at once.
 
-![Record With Components](https://github.com/npruehs/tome-editor/blob/develop/Doc/Manual/Images/RecordWithComponents.png)
+![Record With Components](https://github.com/npruehs/tome-editor/blob/develop/Doc/Manual/Images/NewRecord.png)
 
 Whenever you add a new field to a component, that field will automatically be added to all records that have _all_ existing fields of that component.
 
