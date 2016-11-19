@@ -12,8 +12,6 @@ Because this is a rather abstract topic, we'll walk through a JSON export templa
 
 Tome will create a data file of your custom output format. It will write your file template (.texportf), and replace the special placeholder string `$RECORDS$` with the actual record data (see below).
 
-Placeholders
-
 Placeholder | Minimum Tome Version | Description
 ----------- | -------------------- | -----------
 $RECORDS$ | | Applies .texportr file to all project records.
