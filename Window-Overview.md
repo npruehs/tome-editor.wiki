@@ -1,4 +1,4 @@
-Aside from the menu bar and toolbar at the top and the status bar at the bottom, the main window of the Tome editor is divided into two parts.
+Aside from the menu bar and toolbar at the top and the docked windows at the bottom, the main window of the Tome editor is divided into two parts.
 
 ![Window Overview](https://github.com/npruehs/tome-editor/blob/develop/Doc/Manual/Images/WindowOverview.png)
 
