@@ -132,7 +132,7 @@ Tome inserts the list item delimiter template between each pair of list items:
 
 ### Export Map Template (.texportm)
 
-If your field is of a map type, three different field value templates are applied. Again, you can use the `$FIELD_ID$`, `$KEY_TYPE$`, `$VALUE_TYPE$` and `$FIELD_VALUE$` placeholders:
+If your field is of a map type, three different field value templates are applied. This allows you to specify that maps should be exported differently than other field values. Map templates allow the same placeholders as other values (.texportv).
 
                 "$FIELD_ID$": {
         $FIELD_VALUE$
