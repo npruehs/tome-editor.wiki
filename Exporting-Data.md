@@ -14,10 +14,10 @@ Tome will create a data file of your custom output format. It will write your fi
 
 Placeholder | Minimum Tome Version | Description
 ----------- | -------------------- | -----------
-$RECORDS$ | | Applies .texportr file to all project records.
 $APP_VERSION$ | | Application version number (e.g. 0.6).
 $APP_VERSION_NAME$ | | Application version name (e.g. Hydra).
 $EXPORT_TIME$ | | UTC date and time of the export (ISO 8601).
+$RECORDS$ | | Applies .texportr file to all project records.
 
 An example JSON export file template might look like this:
 
@@ -34,11 +34,11 @@ Upon encountering the `$RECORDS$` placeholder in the file template (see above), 
 
 Placeholder | Minimum Tome Version | Description
 ----------- | -------------------- | -----------
-$RECORD_ID$ | | Unique ID of the record.
-$RECORD_FIELDS$ | | Applies .texportv file to all record field values.
-$RECORD_PARENT$ | | Unique ID of the parent of the record, or an empty string, if none.
 $RECORD_COMPONENTS$ | | Applies .texportc file to all record components.
 $RECORD_DISPLAY_NAME$ | | Editor display name of the record.
+$RECORD_FIELDS$ | | Applies .texportv file to all record field values.
+$RECORD_ID$ | | Unique ID of the record.
+$RECORD_PARENT$ | | Unique ID of the parent of the record, or an empty string, if none.
 
 Example:
 
