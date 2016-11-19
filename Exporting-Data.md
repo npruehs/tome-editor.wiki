@@ -14,9 +14,9 @@ Tome will create a data file of your custom output format. It will write your fi
 
 Placeholder | Minimum Tome Version | Description
 ----------- | -------------------- | -----------
-$APP_VERSION$ | | Application version number (e.g. 0.6).
-$APP_VERSION_NAME$ | | Application version name (e.g. Hydra).
-$EXPORT_TIME$ | | UTC date and time of the export (ISO 8601).
+$APP_VERSION$ | 0.7 | Application version number (e.g. 0.6).
+$APP_VERSION_NAME$ | 0.7 | Application version name (e.g. Hydra).
+$EXPORT_TIME$ | 0.7 | UTC date and time of the export (ISO 8601).
 $RECORDS$ | | Applies .texportr file to all project records.
 
 An example JSON export file template might look like this:
@@ -34,8 +34,8 @@ Upon encountering the `$RECORDS$` placeholder in the file template (see above), 
 
 Placeholder | Minimum Tome Version | Description
 ----------- | -------------------- | -----------
-$RECORD_COMPONENTS$ | | Applies .texportc file to all record components.
-$RECORD_DISPLAY_NAME$ | | Editor display name of the record.
+$RECORD_COMPONENTS$ | 0.3 | Applies .texportc file to all record components.
+$RECORD_DISPLAY_NAME$ | 0.7 | Editor display name of the record.
 $RECORD_FIELDS$ | | Applies .texportv file to all record field values.
 $RECORD_ID$ | | Unique ID of the record.
 $RECORD_PARENT$ | | Unique ID of the parent of the record, or an empty string, if none.
@@ -69,13 +69,13 @@ Next, Tome will write the actual values of all of your record fields by applying
 
 Placeholder | Minimum Tome Version | Description
 ----------- | -------------------- | -----------
-$FIELD_COMPONENT$ | | Name of the component the field belongs to.
-$FIELD_DESCRIPTION$ | | Editor description of the field.
-$FIELD_DISPLAY_NAME$ | | Editor display name of the field.
-$FIELD_ID$ | | Unique ID of the field.
+$FIELD_COMPONENT$ | 0.7 | Name of the component the field belongs to.
+$FIELD_DESCRIPTION$ | 0.7 | Editor description of the field.
+$FIELD_DISPLAY_NAME$ | 0.7 | Editor display name of the field.
+$FIELD_ID$ | 0.3 | Unique ID of the field.
 $FIELD_TYPE$ | | Name of the type of the field, or matching value of the type map of the export template (see below).
 $FIELD_VALUE$ | | Value of the field.
-$RECORD_DISPLAY_NAME$ | | Editor display name of the current record.
+$RECORD_DISPLAY_NAME$ | 0.7 | Editor display name of the current record.
 $RECORD_ID$ | | Unique ID of the current record.
 
 Example:
@@ -94,7 +94,7 @@ In case you are exporting record components, Tome will apply this template for e
 
 Placeholder | Minimum Tome Version | Description
 ----------- | -------------------- | -----------
-$COMPONENT_NAME$ | | Name of the component.
+$COMPONENT_NAME$ | 0.3 | Name of the component.
 
 Example:
 
