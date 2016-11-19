@@ -51,12 +51,4 @@ Existing field definitions can be removed in the Field Definitions window as fol
 1. In the Field Definitions window, select any field.
 1. Click Fields > _Delete Field_.
 
-## Field Facets
-
-Tome allows you to put special constraints on fields called _facets_. With field facets, you can specify the minimum value of an integer, the maximum length of a string, or the required parent of a record reference, just to name a few.
-
-Field facets will automatically show up when adding a new field or editing an existing one.
-
-When editing record field values, these facets will be shown in the textual description of the field, and will automatically be enforced by Tome. This allows you to increase data integrity throughout your project.
-
 Next: [Data Records](https://github.com/npruehs/game-data-editor/wiki/Data-Records)
