@@ -30,17 +30,17 @@ An example JSON export file template might look like this:
 
 ### Export Record Template (.texportr)
 
-Upon encountering the `$RECORDS$` placeholder in the file template (see above), Tome will inject all of your records by applying your record template. You may use `$RECORD_ID$`, `$RECORD_PARENT$` and `$RECORD_FIELDS$` placeholders to specify where to insert your actual data:
+Upon encountering the `$RECORDS$` placeholder in the file template (see above), Tome will inject all of your records by applying your record template.
 
-        {
-            "id": "$RECORD_ID$",
-            "attributes": {
-        $RECORD_FIELDS$
-            },
-            "parent_id": "$RECORD_PARENT$"
-        }
+Placeholder | Minimum Tome Version | Description
+----------- | -------------------- | -----------
+$RECORD_ID$ | | Unique ID of the record.
+$RECORD_FIELDS$ | | Applies .texportv file to all record field values.
+$RECORD_PARENT$ | | Unique ID of the parent of the record, or an empty string, if none.
+$RECORD_COMPONENTS$ | | Applies .texportc file to all record components.
+$RECORD_DISPLAY_NAME$ | | Editor display name of the record.
 
-If your game engine needs fields to be organized as components, you can insert the `$RECORD_COMPONENTS$` placeholder as well. This will cause Tome to apply the components templates as well (see below).
+Example:
 
         {
             "id": "$RECORD_ID$",
