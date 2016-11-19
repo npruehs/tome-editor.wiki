@@ -69,7 +69,7 @@ When editing record field values, these facets will be shown in the textual desc
 
 ## Editing Types
 
-You can modify existing custom types later, adding or removing values.
+You can modify existing custom types later.
 
 1. In the main window, click _Fields > Manage Custom Types..._
 1. In the Custom Types window, double-click any existing type.
