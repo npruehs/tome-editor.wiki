@@ -140,7 +140,15 @@ If your field is of a map type, three different field value templates are applie
 
 ### Export Map Item Template (.texportmi)
 
-For each key-value pair in the map, the map item template is applied, replacing the `$FIELD_KEY$` and `$FIELD_VALUE$` placeholders with the actual values:
+For each key-value pair in the map, the map item template is applied.
+
+Placeholder | Minimum Tome Version | Description
+----------- | -------------------- | -----------
+$FIELD_ID$ | | Unique ID of the list field.
+$FIELD_KEY$ | | Name of the type of the map keys, or matching value of the type map of the export template (see below).
+$FIELD_VALUE$ | | Name of the type of the map values, or matching value of the type map of the export template (see below).
+
+Example:
 
                 "$FIELD_KEY$": "$FIELD_VALUE$"
 
