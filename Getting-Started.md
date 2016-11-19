@@ -7,8 +7,9 @@ The [latest release build](https://github.com/npruehs/tome-editor/releases) can 
 To get a basic understanding of how to work with Tome, we suggest you take a look at the example project [also available at the Releases page](https://github.com/npruehs/tome-editor/releases):
 
 1. Click _File > Open Project_.
-1. Navigate to the extracted example.
-1. Select _Tome Example Project.tproj_.
+1. Navigate to the extracted examples.
+1. Open the folder Tome Example Data Project.
+1. Select _Tome Example Data Project.tproj_.
 
 You can now take a look around and follow the next sections of this manual with some reasonable example data instead of just staring at blank windows.
 
