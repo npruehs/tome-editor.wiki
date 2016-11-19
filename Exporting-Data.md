@@ -65,12 +65,12 @@ Next, Tome will write the actual values of all of your record fields by applying
 
 Placeholder | Minimum Tome Version | Description
 ----------- | -------------------- | -----------
+$FIELD_COMPONENT$ | | Name of the component the field belongs to.
+$FIELD_DESCRIPTION$ | | Editor description of the field.
+$FIELD_DISPLAY_NAME$ | | Editor display name of the field.
 $FIELD_ID$ | | Unique ID of the field.
 $FIELD_TYPE$ | | Name of the type of the field, or matching value of the type map of the export template (see below).
 $FIELD_VALUE$ | | Value of the field.
-$FIELD_COMPONENT$ | | Name of the component the field belongs to.
-$FIELD_DISPLAY_NAME$ | | Editor display name of the field.
-$FIELD_DESCRIPTION$ | | Editor description of the field.
 $RECORD_DISPLAY_NAME$ | | Editor display name of the current record.
 $RECORD_ID$ | | Unique ID of the current record.
 
