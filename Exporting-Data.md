@@ -88,6 +88,12 @@ Just as for records, field values often require to be separated from each other 
 
 In case you are exporting record components, Tome will apply this template for each component that contains at least one field used by the record.
 
+Placeholder | Minimum Tome Version | Description
+----------- | -------------------- | -----------
+$COMPONENT_NAME$ | | Name of the component.
+
+Example:
+
                 "$COMPONENT_NAME$"
 
 ### Export Component Delimiter (.texportcd)
