@@ -53,6 +53,10 @@ Example:
             "parent_id": "$RECORD_PARENT$"
         }
 
+In some cases, you want a handful of fields to be handled differently from others. For example, some XML data formats might require you to export a field as XML attribute, while all other data should be exported as XML elements.
+
+Tome allows you to use the `$FIELD_VALUE:yourfieldname$` placeholder to insert the value of `yourfieldname` at the specified place in your record template. The respective field will automatically be skipped when evaluating the `$RECORD_FIELDS$` placeholder.
+
 ### Export Record Delimiter (.texportrd)
 
 As most text-based data formats require records to be separated from each other by one or more delimiter characters, you may specify your delimiter string in this additional file. This will be inserted after each record except for the last one. In our JSON example, this file contains just a single comma and a line break.
@@ -157,12 +161,6 @@ Example:
 Tome inserts the map item delimiter template between the key-value pairs:
 
     ,
-
-## Special Handling Of Specific Fields
-
-In some cases, you want a handful of fields to be handled differently from others. For example, some XML data formats might require you to export a field as XML attribute, while all other data should be exported as XML elements.
-
-Tome allows you to use the `$FIELD_VALUE:yourfieldname$` placeholder to insert the value of `yourfieldname` at the specified place in your export template. The respective field will automatically be skipped when evaluating the `$RECORD_FIELDS$` placeholder.
 
 ## Adding Export Templates
 
