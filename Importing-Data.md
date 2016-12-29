@@ -31,11 +31,13 @@ In import templates, you need to add the following XML elements:
 * **IgnoredIds.** May contain an arbitrary number of Id children. If you want to include comments in your data source, or to skip some records, you may specify which rows to skip here. Tome will ignore any records of your source who have a matching ignored id in their IdColumn (see above).
 * **Parameters.** XLSX data sources require an additional parameter Sheet, specifying which sheet to import. Other data sources don't need additional parameters.
 
+After having a created an XML file with the above contents, you can save it with the extension `timport` and add it to your project from the Project Overview window.
+ 
 ## Importing Data
 
 After having added the import template to your project file, it will be available from the Import menu:
 
 1. In the main window menu bar, click Import.
 1. Select the template to import the data with.
-1. Specify an input file.
+1. Specify an input source.
 1. Observe the import results in the Output window.
