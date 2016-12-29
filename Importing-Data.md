@@ -41,3 +41,5 @@ After having added the import template to your project file, it will be availabl
 1. Select the template to import the data with.
 1. Specify an input source.
 1. Observe the import results in the Output window.
+
+Next: [Game Configurations](https://github.com/npruehs/game-data-editor/wiki/Game-Configurations)
