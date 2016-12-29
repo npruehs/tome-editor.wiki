@@ -21,10 +21,10 @@ Just as with exports, Tome needs to know how to import your data. With _import t
 
 In import templates, you need to add the following XML elements:
 
-* Name. Name of your import template, as it should appear in the editor.
-* SourceType. Whether you want to import from CSV, XSLX or GoogleSheets.
-* IdColumn. Header of the column of your data source that specifies the ids of the records to import.
-* RootRecordId. If your data source contains any record IDs that are not already present in your Tome project, the import will cause new records to be created and automatically parented to the record with this RootRecordId.
-* ColumnMap. May contain an arbitrary number of Mapping children. Each Mapping specifies a ColumnName to map to an existing Tome FieldId. When importing data from your source, Tome will replace all column headers matching any mapping.
-* IgnoredIds. May contain an arbitrary number of Id children. If you want to include comments in your data source, or to skip some records, you may specify which rows to skip here. Tome will ignore any records of your source who have a matching ignored id in their IdColumn (see above).
-* Parameters. Some data sources require additional parameters (such as which sheet to import).
+* **Name.** Name of your import template, as it should appear in the editor.
+* **SourceType.** Whether you want to import from CSV, XSLX or GoogleSheets.
+* **IdColumn.** Header of the column of your data source that specifies the ids of the records to import.
+* **RootRecordId.** If your data source contains any record IDs that are not already present in your Tome project, the import will cause new records to be created and automatically parented to the record with this RootRecordId.
+* **ColumnMap.** May contain an arbitrary number of Mapping children. Each Mapping specifies a ColumnName to map to an existing Tome FieldId. When importing data from your source, Tome will replace all column headers matching any mapping.
+* **IgnoredIds.** May contain an arbitrary number of Id children. If you want to include comments in your data source, or to skip some records, you may specify which rows to skip here. Tome will ignore any records of your source who have a matching ignored id in their IdColumn (see above).
+* **Parameters.** Some data sources require additional parameters (such as which sheet to import).
