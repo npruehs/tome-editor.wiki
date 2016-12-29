@@ -30,3 +30,12 @@ In import templates, you need to add the following XML elements:
 * **ColumnMap.** May contain an arbitrary number of Mapping children. Each Mapping specifies a ColumnName to map to an existing Tome FieldId. When importing data from your source, Tome will replace all column headers matching any mapping.
 * **IgnoredIds.** May contain an arbitrary number of Id children. If you want to include comments in your data source, or to skip some records, you may specify which rows to skip here. Tome will ignore any records of your source who have a matching ignored id in their IdColumn (see above).
 * **Parameters.** XLSX data sources require an additional parameter Sheet, specifying which sheet to import. Other data sources don't need additional parameters.
+
+## Importing Data
+
+After having added the import template to your project file, it will be available from the Import menu:
+
+1. In the main window menu bar, click Import.
+1. Select the template to import the data with.
+1. Specify an input file.
+1. Observe the import results in the Output window.
