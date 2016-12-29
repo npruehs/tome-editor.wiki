@@ -6,8 +6,8 @@ Just as with exports, Tome needs to know how to import your data. With _import t
 
     <?xml version="1.0" encoding="UTF-8"?>
     <Template Version="1">
-        <Name>Units (CSV)</Name>
-        <SourceType>CSV</SourceType>
+        <Name>Units (XLSX)</Name>
+        <SourceType>XLSX</SourceType>
         <IdColumn>ID</IdColumn>
         <RootRecordId>Unit</RootRecordId>
         <ColumnMap>
@@ -16,7 +16,9 @@ Just as with exports, Tome needs to know how to import your data. With _import t
         <IgnoredIds>
             <Id>COMMENT</Id>
         </IgnoredIds>
-        <Parameters/>
+        <Parameters>
+            <Parameter Key="Sheet" Value="Sheet1"/>
+        </Parameters>
     </Template>
 
 In import templates, you need to add the following XML elements:
@@ -27,4 +29,4 @@ In import templates, you need to add the following XML elements:
 * **RootRecordId.** If your data source contains any record IDs that are not already present in your Tome project, the import will cause new records to be created and automatically parented to the record with this RootRecordId.
 * **ColumnMap.** May contain an arbitrary number of Mapping children. Each Mapping specifies a ColumnName to map to an existing Tome FieldId. When importing data from your source, Tome will replace all column headers matching any mapping.
 * **IgnoredIds.** May contain an arbitrary number of Id children. If you want to include comments in your data source, or to skip some records, you may specify which rows to skip here. Tome will ignore any records of your source who have a matching ignored id in their IdColumn (see above).
-* **Parameters.** Some data sources require additional parameters (such as which sheet to import).
+* **Parameters.** XLSX data sources require an additional parameter Sheet, specifying which sheet to import. Other data sources don't need additional parameters.
