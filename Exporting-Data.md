@@ -82,6 +82,25 @@ Example:
 
           "$FIELD_ID$": "$FIELD_VALUE$"
 
+### Export Localized Field Value Template (.texportvloc)
+
+Whenever encountering a field of a derived type with the _Localized_ facet, Tome will apply your localized field value template instead. This allows you to export localization keys here instead, and creating another export template for exporting the actual localization data. Then, you can import the data with the localization keys once in your game, and the localized strings multiple times, once for each language.
+
+Placeholder | Minimum Tome Version | Description
+----------- | -------------------- | -----------
+$FIELD_COMPONENT$ | 0.8 | Name of the component the field belongs to.
+$FIELD_DESCRIPTION$ | 0.8 | Editor description of the field.
+$FIELD_DISPLAY_NAME$ | 0.8 | Editor display name of the field.
+$FIELD_ID$ | 0.8 | Unique ID of the field.
+$FIELD_TYPE$ | 0.8 | Name of the type of the field, or matching value of the type map of the export template (see below).
+$FIELD_VALUE$ | 0.8 | Value of the field.
+$RECORD_DISPLAY_NAME$ | 0.8 | Editor display name of the current record.
+$RECORD_ID$ | 0.8 | Unique ID of the current record.
+
+Example:
+
+          "$FIELD_ID$": "$RECORD_ROOT$.$RECORD_ID$.$FIELD_ID$"
+
 ### Export Field Value Delimiter (.texportvd)
 
 Just as for records, field values often require to be separated from each other by one or more delimiter characters. This will be inserted after each field value of the same record, except for the last one. Again, in our JSON example, this file contains just a single comma and a line break.
