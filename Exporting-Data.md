@@ -39,6 +39,7 @@ $RECORD_DISPLAY_NAME$ | 0.7 | Editor display name of the record.
 $RECORD_FIELDS$ | 0.3| Applies .texportv file to all record field values.
 $RECORD_ID$ | 0.3 | Unique ID of the record.
 $RECORD_PARENT$ | 0.4 | Unique ID of the parent of the record, or an empty string, if none.
+$RECORD_ROOT$ | 0.8 | Unique ID of the root of the record, or the id of the current record, if it's a root itself.
 
 Example:
 
@@ -77,6 +78,8 @@ $FIELD_TYPE$ | 0.3 | Name of the type of the field, or matching value of the typ
 $FIELD_VALUE$ | 0.3 | Value of the field.
 $RECORD_DISPLAY_NAME$ | 0.7 | Editor display name of the current record.
 $RECORD_ID$ | 0.3 | Unique ID of the current record.
+$RECORD_PARENT$ | 0.8 | Unique ID of the parent of the record, or an empty string, if none.
+$RECORD_ROOT$ | 0.8 | Unique ID of the root of the record, or the id of the current record, if it's a root itself.
 
 Example:
 
@@ -96,6 +99,8 @@ $FIELD_TYPE$ | 0.8 | Name of the type of the field, or matching value of the typ
 $FIELD_VALUE$ | 0.8 | Value of the field.
 $RECORD_DISPLAY_NAME$ | 0.8 | Editor display name of the current record.
 $RECORD_ID$ | 0.8 | Unique ID of the current record.
+$RECORD_PARENT$ | 0.8 | Unique ID of the parent of the record, or an empty string, if none.
+$RECORD_ROOT$ | 0.8 | Unique ID of the root of the record, or the id of the current record, if it's a root itself.
 
 Example:
 
