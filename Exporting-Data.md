@@ -217,6 +217,8 @@ You may also exclude specific records and/or fields from being exported. Inside 
 
 Note that records without any fields are not exported. Consequently, records whose parents don't have any fields will have their parent id reset for the export.
 
+Tome allows you to specify the `ExportLocalizedFieldsOnly` attribute to restrict data export to custom types with the Localized facet. This way, you can create export templates for exporting localization data to send to your localization team and import in your game.
+
 ## Exporting Data
 
 After having added the export template to your project file, it will be available from the Export menu:
