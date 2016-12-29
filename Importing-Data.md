@@ -1,4 +1,4 @@
-In addition to exporting data, Tome allows you to import data from various sources.
+In addition to exporting data, Tome allows you to import data from CSV, XSLX or GoogleSheets.
 
 ![Data Import](https://github.com/npruehs/tome-editor/blob/develop/Doc/Manual/Images/ImportData.png)
 
