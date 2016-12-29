@@ -84,7 +84,7 @@ Example:
 
 ### Export Localized Field Value Template (.texportvloc)
 
-Whenever encountering a field of a derived type with the _Localized_ facet, Tome will apply your localized field value template instead. This allows you to export localization keys here instead, and creating another export template for exporting the actual localization data. Then, you can import the data with the localization keys once in your game, and the localized strings multiple times, once for each language.
+Whenever encountering a field of a derived type with the _Localized_ facet, Tome will apply your localized field value template instead. This allows you to export localization keys here, and creating another export template for exporting the actual localization data. Then, you can import the data with the localization keys once in your game, and the localized strings multiple times, once for each language.
 
 Placeholder | Minimum Tome Version | Description
 ----------- | -------------------- | -----------
