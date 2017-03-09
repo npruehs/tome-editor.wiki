@@ -47,4 +47,8 @@ After having added the import template to your project file, it will be availabl
 1. Specify an input source.
 1. Observe the import results in the Output window.
 
+Tome will automatically try to convert the imported data to the format corresponding to the type of the respective fields. When importing lists, list items have to be separated by commas.
+
+> Importing maps is not supported.
+
 Next: [Game Configurations](https://github.com/npruehs/game-data-editor/wiki/Game-Configurations)
