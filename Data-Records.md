@@ -24,6 +24,8 @@ By double-clicking any field in the Record Table to the right, you can edit the 
 
 You can always revert the current field value to the value inherited from the record parent, if any, or to the default value of the field, otherwise.
 
+If you've selected multiple records who share the same parent, you can change their field values all at once.
+
 ## Reverting Records
 
 Just like fields can be reverted to the value inherited from the record parent or to the default value of the field, so can whole records. Reverting a record has the same effect as reverting all of its fields individually.
@@ -33,6 +35,8 @@ Just like fields can be reverted to the value inherited from the record parent o
 1. Click _Yes_.
 
 ![Revert Record](https://github.com/npruehs/tome-editor/blob/develop/Doc/Manual/Images/RevertRecord.png)
+
+If you've selected multiple records who share the same parent, you can revert them all at once.
 
 ## Duplicating Records
 
@@ -50,6 +54,8 @@ Existing records can be removed at any time from the main window:
 
 1. In the main window, select any record.
 1. Click _Records > Delete Record_.
+
+If you've selected multiple records who share the same parent, you can delete them all at once.
 
 ## Record Hierarchy
 
