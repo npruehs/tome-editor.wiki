@@ -17,6 +17,7 @@ Placeholder | Minimum Tome Version | Description
 $APP_VERSION$ | 0.7 | Application version number (e.g. 0.6).
 $APP_VERSION_NAME$ | 0.7 | Application version name (e.g. Hydra).
 $EXPORT_TIME$ | 0.7 | UTC date and time of the export (ISO 8601).
+$HASH$ | 0.9 | MD5 hash of all record data (not the exported file itself).
 $RECORDS$ | 0.3 | Applies .texportr file to all project records.
 
 An example JSON export file template might look like this:
