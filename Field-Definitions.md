@@ -6,6 +6,7 @@ Currently, Tome supports the following basic data types:
 
 * **Boolean.** Boolean value (true or false).
 * **Color.** 32-bit RGBA color.
+* **File.** Relative or absolute path to another file, with or without file extension.
 * **Integer.** 32-bit signed integer.
 * **Real.** Single-precision floating-point number.
 * **Reference.** Reference to another record of data (e.g. projectile fired by a weapon).
