@@ -9,12 +9,24 @@ Common Tome projects consist of several files, each of which can be checked in t
 * **Custom Type Files (.ttypes).** Store custom types, such as user-defined enumerations and their constraints.
 * **Export Template Files (.texport).** Specify how to export game data so it can be read by the game engine.
 
+Tome has three different ways of assigning unique ids to data records.
+
+* **Integer.** Automatically assign increasing positive integer ids to all records.
+* **UUID.** Automatically assign Universally Unique Identifiers (UUIDs) to all records.
+* **String.** Manually assign string ids to all records.
+
+When choosing integer ids or UUIDs, Tome will automatically assign a new id whenever you create a new data record, or duplicate an existing one. You can always check the record ids, but won't be able to change them.
+
+You can also manually assign string ids to your data records. In this case, you always have to specify an id yourself when creating a new record, or duplicating an existing one. If you try to assign the same string id twice, Tome will show an error message. You can always check and change the record ids.
+
+
 ## Creating Projects
 
 Creating a new Tome project is pretty straight-forward:
 
 1. Click _File > New Project..._
 1. Specify a project name and location to create the project files at.
+1. Decide which type of record ids you want to use for your project.
 1. Click _OK_.
 
 When creating a new Tome project, the above files will be created automatically in the specified directory.
