@@ -12,6 +12,8 @@ New data records can be added to your game as follows:
 
 ![New Record](https://github.com/npruehs/tome-editor/blob/develop/Doc/Manual/Images/NewRecord.png)
 
+If you've defined any [field](https://github.com/npruehs/tome-editor/wiki/Field-Definitions) of type File, and that field references image files, you can also have Tome use that field for showing icons in the record tree.
+
 ## Editing Records
 
 Records can be edited just by double-clicking any record in the Record Tree to the left. This shows the same window as adding a new record, and allows changing record names and fields.
