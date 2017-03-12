@@ -244,6 +244,8 @@ Note that records without any fields are not exported. Consequently, records who
 
 Tome allows you to specify the `ExportLocalizedFieldsOnly` attribute to restrict data export to custom types with the _Localized_ facet. This way, you can create export templates for exporting localization data to send to your localization team and import in your game.
 
+You can always select _File > Reload Project_ to reload all export templates. This allows for faster iteration.
+
 ## Exporting Data
 
 After having added the export template to your project file, it will be available from the Export menu:
