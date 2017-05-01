@@ -71,7 +71,13 @@ The following facets are available:
 
 Facet | Type | Minimum Tome Version | Description
 ----- | ---- | -------------------- | -----------
-Localized | String | 0.8 | Exported using the [.texportvloc](https://github.com/npruehs/tome-editor/wiki/Exporting-Data#export-localized-field-value-template-texportvloc) template instead of the [.texportv](https://github.com/npruehs/tome-editor/wiki/Exporting-Data#export-field-value-template-texportv) template.
+Localized | String | 0.8 | Field value is exported using the [.texportvloc](https://github.com/npruehs/tome-editor/wiki/Exporting-Data#export-localized-field-value-template-texportvloc) template instead of the [.texportv](https://github.com/npruehs/tome-editor/wiki/Exporting-Data#export-field-value-template-texportv) template.
+Minimum Value | Integer | 0.6 | Field value must not be less than the specified minimum value.
+Maximum Value | Integer, Real | 0.6 | Field value must not be greater than the specified minimum value.
+Maximum Length| String | 0.6 | Field value must not be longer than the specified number of characters.
+
+
+
 
 ## Editing Types
 
