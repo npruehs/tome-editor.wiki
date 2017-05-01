@@ -67,6 +67,12 @@ When editing record field values, these facets will be shown in the textual desc
 1. Close the Derived Type window by clicking _OK_.
 1. Close the Custom Types window.
 
+The following facets are available:
+
+Facet | Type | Minimum Tome Version | Description
+----- | ---- | -------------------- | -----------
+Localized | String | 0.8 | Exported using the [.texportvloc](https://github.com/npruehs/tome-editor/wiki/Exporting-Data#export-localized-field-value-template-texportvloc) template instead of the [.texportv](https://github.com/npruehs/tome-editor/wiki/Exporting-Data#export-field-value-template-texportv) template.
+
 ## Editing Types
 
 You can modify existing custom types later.
