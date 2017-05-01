@@ -75,9 +75,9 @@ Localized | String | 0.8 | Field value is exported using the [.texportvloc](http
 Minimum Value | Integer | 0.6 | Field value must not be less than the specified minimum value.
 Maximum Value | Integer, Real | 0.6 | Field value must not be greater than the specified minimum value.
 Maximum Length| String | 0.6 | Field value must not be longer than the specified number of characters.
-
-
-
+Required Ancestor | Reference | 0.6 | Field value must denote any child or descendant of the specified record.
+Removed File Prefix | File | 0.9 | Whenever picking a file, remove this prefix for setting the actual field value (e.g. directory names).
+Removed File Suffix| File | 0.9 | Whenever picking a file, remove this suffix for setting the actual field value (e.g. file extension).
 
 ## Editing Types
 
