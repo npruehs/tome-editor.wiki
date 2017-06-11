@@ -2,6 +2,8 @@ Aside from the menu bar and toolbar at the top and the docked windows at the bot
 
 ![Window Overview](https://github.com/npruehs/tome-editor/blob/develop/Doc/Manual/Images/WindowOverview.png)
 
+This is commonly referred to as the [master-detail pattern](https://en.wikipedia.org/wiki/Master%E2%80%93detail_interface): You can select a record in the _record tree_ to the left, and view and edit its values in the _record table_ to the right.
+
 ## Records Tree
 
 The Records Tree to the left shows all [records](https://github.com/npruehs/tome-editor/wiki/Data-Records) of your project. Select any record in the tree view to show its data in the Record Table.
