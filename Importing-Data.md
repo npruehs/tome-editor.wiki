@@ -28,8 +28,11 @@ In import templates, you need to add the following XML elements:
 * **Name.** Name of your import template, as it should appear in the editor.
 * **SourceType.** Whether you want to import from CSV, XSLX or GoogleSheets.
 * **IdColumn.** Header of the column of your data source that specifies the ids of the records to import.
+* **DisplayNameColumn.** Since Tome 1.1. Header of the column of your data source that specifies the display names of the records to import. Will fall back to the record id if not specified.
+* **EditorIconFieldIdColumn.** Since Tome 1.1. Header of the column of your data source that specifies the editor icon field ids of the records to import.
 * **RootRecordId.** If your data source contains any record IDs that are not already present in your Tome project, the import will cause new records to be created and automatically parented to the record with this RootRecordId.
 * **ColumnMap.** May contain an arbitrary number of Mapping children. Each Mapping specifies a ColumnName to map to an existing Tome FieldId. When importing data from your source, Tome will replace all column headers matching any mapping. Note that line breaks in Excel cells will be replaced by an underscore (_) for the import, so your ColumnName should do so as well.
+* **StringReplacementMap.** Since Tome 1.1. Element with two element children String and ReplaceWith.
 * **IgnoredIds.** May contain an arbitrary number of Id children. If you want to include comments in your data source, or to skip some records, you may specify which rows to skip here. Tome will ignore any records of your source who have a matching ignored id in their IdColumn (see above).
 * **Parameters.** XLSX data sources require an additional parameter Sheet, specifying which sheet to import. Other data sources don't need additional parameters.
 
